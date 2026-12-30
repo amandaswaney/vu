@@ -1,0 +1,182 @@
+# Logement|Housing
+le loyer|rent|Je paie mon [loyer] le premier du mois.|I pay my rent on the first of the month.
+le bail|lease|Nous avons signé un [bail] d'un an avec le propriétaire.|We signed a one-year lease with the landlord.
+le voisin|neighbour|Mon [voisin] du dessus marche toute la nuit.|My upstairs neighbour walks around all night.
+le chauffage|heating|Il fait froid, le [chauffage] est encore en panne.|It's cold, the heating is broken again.
+le déménagement|move|On a loué un camion pour le [déménagement].|We rented a truck for the move.
+l'ascenseur|elevator|L'[ascenseur] est bloqué, il faut prendre l'escalier.|The elevator is stuck, we have to take the stairs.
+la banlieue|suburbs|En [banlieue], les maisons sont plus grandes, mais il faut une voiture.|In the suburbs houses are bigger, but you need a car.
+meublé|furnished|L'appartement est [meublé] : il y a déjà un lit et une table.|The apartment is furnished: there's already a bed and a table.
+la colocation|flat-sharing|Pour payer moins cher, il vit en [colocation] avec deux amis.|To pay less, he shares a place with two friends.
+la fuite|leak|Il y a une [fuite] sous l'évier, l'eau coule partout.|There's a leak under the sink, water is running everywhere.
+rénover|to renovate|Ils veulent [rénover] la vieille cuisine avant l'hiver.|They want to renovate the old kitchen before winter.
+la propriété|ownership, property|Avec ces prix, l'accès à la [propriété] devient impossible pour les jeunes.|With these prices, home ownership is becoming impossible for young people.
+# Travail|Work
+l'entretien d'embauche|job interview|J'ai mis une cravate pour mon [entretien d'embauche].|I put on a tie for my job interview.
+le salaire|salary|Elle a changé d'emploi pour gagner un meilleur [salaire].|She changed jobs to earn a better salary.
+le collègue|colleague|Mon [collègue] prend ma tasse au bureau tous les matins.|My colleague takes my mug at the office every morning.
+le congé|leave, day off|Je suis en [congé] lundi, ne m'appelez pas.|I'm off on Monday, don't call me.
+le télétravail|remote work|Grâce au [télétravail], je travaille en pyjama.|Thanks to remote work, I work in my pyjamas.
+embaucher|to hire|Le restaurant va [embaucher] deux nouveaux serveurs.|The restaurant is going to hire two new waiters.
+licencier|to lay off|L'usine ferme et doit [licencier] cent personnes.|The factory is closing and has to lay off a hundred people.
+le syndicat|union|Le [syndicat] défend les droits des employés.|The union defends employees' rights.
+la grève|strike|Les chauffeurs sont en [grève], il n'y a pas d'autobus.|The drivers are on strike, there are no buses.
+bénévole|volunteer|Il est [bénévole] : il aide sans être payé.|He's a volunteer: he helps without being paid.
+l'horaire|schedule|Son [horaire] change chaque semaine, tantôt le jour, tantôt la nuit.|His schedule changes every week, sometimes days, sometimes nights.
+la retraite|retirement|À 65 ans, elle a pris sa [retraite] et acheté un bateau.|At 65 she retired and bought a boat.
+# Santé|Health
+l'ordonnance|prescription|Le pharmacien demande l'[ordonnance] du médecin.|The pharmacist asks for the doctor's prescription.
+le rendez-vous|appointment|J'ai [rendez-vous] chez le dentiste à 14 heures.|I have an appointment at the dentist's at 2 p.m.
+les urgences|emergency room|Il s'est cassé le bras, on l'a emmené aux [urgences].|He broke his arm, we took him to the emergency room.
+la grippe|flu|Elle a de la fièvre et elle tousse, c'est la [grippe].|She has a fever and a cough, it's the flu.
+guérir|to recover, cure|Avec du repos, tu vas [guérir] en une semaine.|With rest, you'll recover in a week.
+le sommeil|sleep|Le manque de [sommeil] rend tout le monde de mauvaise humeur.|Lack of sleep puts everyone in a bad mood.
+l'alimentation|diet|Une [alimentation] équilibrée contient des fruits et des légumes.|A balanced diet includes fruit and vegetables.
+le vaccin|vaccine|L'infirmière prépare le [vaccin] avant la piqûre.|The nurse prepares the vaccine before the injection.
+la douleur|pain|La [douleur] au genou revient quand il pleut.|The knee pain comes back when it rains.
+soigner|to treat, care for|Un vétérinaire sait [soigner] les animaux.|A vet knows how to treat animals.
+le bien-être|well-being|Le yoga améliore le [bien-être] et réduit le stress.|Yoga improves well-being and reduces stress.
+l'infirmière|nurse|L'[infirmière] de nuit passe dans chaque chambre de l'hôpital.|The night nurse visits every room in the hospital.
+# Éducation|Education
+l'inscription|registration|L'[inscription] au cours ferme vendredi, remplis le formulaire.|Registration for the course closes on Friday, fill in the form.
+la bourse|scholarship|Grâce à une [bourse], elle étudie sans payer.|Thanks to a scholarship, she studies without paying.
+échouer|to fail|Il n'a pas étudié, il va [échouer] à son examen.|He hasn't studied, he's going to fail his exam.
+réussir|to pass, succeed|Elle a tout révisé, elle va [réussir].|She has revised everything, she's going to pass.
+le diplôme|diploma|Après trois ans d'études, il a reçu son [diplôme].|After three years of study, he received his diploma.
+la matière|school subject|Ma [matière] préférée à l'école, c'est l'histoire.|My favourite subject at school is history.
+le stage|internship|Pour apprendre le métier, elle fait un [stage] dans un journal.|To learn the job, she's doing an internship at a newspaper.
+la formation|training|L'entreprise offre une [formation] pour apprendre le nouveau logiciel.|The company offers training to learn the new software.
+les frais de scolarité|tuition fees|Les [frais de scolarité] augmentent, et les étudiants protestent.|Tuition fees are going up, and students are protesting.
+la bibliothèque|library|On emprunte des livres gratuitement à la [bibliothèque].|You borrow books for free at the library.
+la garderie|daycare|Les parents déposent leur bébé à la [garderie] avant le travail.|Parents drop their baby off at daycare before work.
+enseigner|to teach|Elle adore [enseigner] la musique aux enfants.|She loves teaching music to children.
+# Environnement|Environment
+le recyclage|recycling|Les bouteilles et le papier vont au [recyclage].|Bottles and paper go in the recycling.
+la pollution|pollution|Les voitures causent beaucoup de [pollution] en ville.|Cars cause a lot of pollution in the city.
+gaspiller|to waste|Ferme le robinet, il ne faut pas [gaspiller] l'eau.|Turn off the tap, we mustn't waste water.
+durable|sustainable|Le vélo est un moyen de transport [durable].|Cycling is a sustainable means of transport.
+le réchauffement|warming|Le [réchauffement] climatique fait fondre les glaciers.|Global warming is melting the glaciers.
+les déchets|waste, garbage|On a ramassé dix sacs de [déchets] sur la plage.|We picked up ten bags of garbage on the beach.
+l'éolienne|wind turbine|L'[éolienne] produit de l'électricité avec le vent.|The wind turbine makes electricity from the wind.
+emballer|to wrap|Inutile d'[emballer] chaque fruit dans du plastique.|There's no need to wrap each fruit in plastic.
+l'espèce|species|Cet oiseau est une [espèce] en danger.|This bird is an endangered species.
+la sécheresse|drought|Il n'a pas plu depuis trois mois, c'est la [sécheresse].|It hasn't rained for three months, it's a drought.
+réduire|to reduce|Il faut [réduire] nos émissions de moitié.|We must cut our emissions by half.
+l'essence|gasoline|Son auto consomme trop d'[essence], il en achète une électrique.|His car uses too much gas, he's buying an electric one.
+# Technologie|Technology
+l'écran|screen|Il a laissé tomber son téléphone et l'[écran] est cassé.|He dropped his phone and the screen is broken.
+le mot de passe|password|J'ai oublié mon [mot de passe], je ne peux pas me connecter.|I forgot my password, I can't log in.
+télécharger|to download|Vous pouvez [télécharger] l'application gratuitement.|You can download the app for free.
+les données|data|Le site garde vos [données] personnelles, comme votre adresse.|The site keeps your personal data, such as your address.
+la vie privée|privacy|Ces caméras partout menacent notre [vie privée].|These cameras everywhere threaten our privacy.
+le réseau|network, signal|Dans le métro, il n'y a pas de [réseau], impossible d'appeler.|In the metro there's no signal, you can't call.
+l'intelligence artificielle|artificial intelligence|L'[intelligence artificielle] peut écrire un poème en une seconde.|Artificial intelligence can write a poem in a second.
+le logiciel|software|Ce [logiciel] permet de corriger les photos sur l'ordinateur.|This software lets you retouch photos on the computer.
+en ligne|online|J'achète mes vêtements [en ligne], sans sortir de chez moi.|I buy my clothes online, without leaving home.
+le pirate informatique|hacker|Un [pirate informatique] a volé les numéros de carte.|A hacker stole the card numbers.
+la pièce jointe|attachment|N'ouvre pas la [pièce jointe] de ce courriel étrange.|Don't open the attachment in that strange email.
+numérique|digital|Je préfère le livre en papier au livre [numérique].|I prefer paper books to digital books.
+# Médias|Media
+le journal|newspaper|Mon père lit le [journal] en buvant son café.|My father reads the newspaper while drinking his coffee.
+la une|front page|Sa photo est à la [une] de tous les journaux.|His photo is on the front page of every newspaper.
+l'abonnement|subscription|J'ai annulé mon [abonnement] au magazine, il coûtait trop cher.|I cancelled my magazine subscription, it cost too much.
+la publicité|advertising, ad|Le film est interrompu par la [publicité] toutes les dix minutes.|The film is interrupted by ads every ten minutes.
+le reportage|news report|Ce [reportage] montre la vie des pêcheurs.|This report shows the lives of fishermen.
+la source|source|Un bon journaliste vérifie toujours sa [source].|A good journalist always checks their source.
+la rumeur|rumour|Ce n'est pas vrai, c'est seulement une [rumeur].|It's not true, it's only a rumour.
+l'auditeur|listener|Un [auditeur] a appelé la radio pour gagner un voyage.|A listener called the radio station to win a trip.
+la fausse nouvelle|fake news|Cette [fausse nouvelle] a été partagée un million de fois avant d'être corrigée.|This fake news story was shared a million times before being corrected.
+en direct|live|Le concert est diffusé [en direct] ce soir à 20 heures.|The concert is broadcast live tonight at 8 p.m.
+le réseau social|social network|Il publie une photo de son chat sur un [réseau social] chaque jour.|He posts a photo of his cat on a social network every day.
+l'enquête|investigation, survey|Selon une [enquête], huit personnes sur dix lisent les titres seulement.|According to a survey, eight in ten people only read headlines.
+# Transports|Transport
+l'embouteillage|traffic jam|Je suis en retard à cause d'un [embouteillage] sur le pont.|I'm late because of a traffic jam on the bridge.
+le vol|flight|Notre [vol] pour Paris part de la porte 12.|Our flight to Paris leaves from gate 12.
+la correspondance|connection, transfer|J'ai manqué ma [correspondance], le prochain train est demain.|I missed my connection, the next train is tomorrow.
+le permis de conduire|driver's licence|Le policier demande mon [permis de conduire].|The police officer asks for my driver's licence.
+la piste cyclable|bike lane|En vélo, restez sur la [piste cyclable].|On a bike, stay in the bike lane.
+le trajet|trip, commute|Mon [trajet] pour aller au bureau dure une heure.|My commute to the office takes an hour.
+le covoiturage|carpooling|Avec le [covoiturage], quatre personnes partagent une seule voiture.|With carpooling, four people share a single car.
+le quai|platform|Attendez le train sur le [quai] numéro 3.|Wait for the train on platform number 3.
+stationner|to park|Il est interdit de [stationner] devant l'hôpital.|Parking in front of the hospital is forbidden.
+le retard|delay|Le train a vingt minutes de [retard].|The train is twenty minutes late.
+le piéton|pedestrian|Le [piéton] traverse la rue au feu vert.|The pedestrian crosses the street on the green light.
+le billet|ticket|N'oublie pas ton [billet] d'avion et ton passeport.|Don't forget your plane ticket and your passport.
+# Voyage|Travel
+le séjour|stay|Notre [séjour] à l'hôtel a duré trois nuits.|Our stay at the hotel lasted three nights.
+la douane|customs|À la [douane], on a ouvert toutes mes valises.|At customs, they opened all my suitcases.
+réserver|to book|Il faut [réserver] une table, le restaurant est toujours plein.|You have to book a table, the restaurant is always full.
+la valise|suitcase|Ma [valise] pèse trente kilos, j'ai trop de chaussures.|My suitcase weighs thirty kilos, I have too many shoes.
+dépaysant|like a change of scenery|Dormir dans un igloo, c'est vraiment [dépaysant].|Sleeping in an igloo is a real change of scenery.
+le guide|guide|Le [guide] raconte l'histoire du château aux touristes.|The guide tells tourists the story of the castle.
+l'hébergement|accommodation|Le prix comprend l'[hébergement] et le petit déjeuner.|The price includes accommodation and breakfast.
+la randonnée|hike|Pour la [randonnée] en montagne, mettez de bonnes chaussures.|For the mountain hike, wear good shoes.
+annuler|to cancel|Il est malade, il doit [annuler] son voyage.|He's ill, he has to cancel his trip.
+le décalage horaire|jet lag, time difference|Il est trois heures du matin et je ne dors pas : c'est le [décalage horaire].|It's three in the morning and I'm not asleep: it's jet lag.
+le souvenir|souvenir, memory|Elle rapporte un petit [souvenir] pour chaque ami.|She brings back a small souvenir for each friend.
+la haute saison|peak season|En [haute saison], les plages sont pleines et les prix doublent.|In peak season, beaches are full and prices double.
+# Argent et achats|Money and shopping
+le rabais|discount|Ce manteau est à moitié prix, quel [rabais] !|This coat is half price, what a discount!
+rembourser|to refund|L'article est cassé, le magasin doit me [rembourser].|The item is broken, the store has to refund me.
+l'épargne|savings|Son [épargne] à la banque va payer la maison.|Her savings at the bank will pay for the house.
+la dette|debt|Il a emprunté trop d'argent et sa [dette] augmente.|He borrowed too much money and his debt is growing.
+le reçu|receipt|Gardez le [reçu] pour échanger l'article.|Keep the receipt to exchange the item.
+le prêt|loan|La banque lui accorde un [prêt] pour acheter une auto.|The bank is giving him a loan to buy a car.
+dépenser|to spend|Il aime [dépenser] tout son argent en une journée.|He likes to spend all his money in one day.
+les impôts|taxes|Chaque printemps, on paie ses [impôts] au gouvernement.|Every spring, people pay their taxes to the government.
+le consommateur|consumer|Le [consommateur] veut des prix bas et de la qualité.|Consumers want low prices and quality.
+d'occasion|second-hand|Je n'achète pas neuf, je préfère les meubles [d'occasion].|I don't buy new, I prefer second-hand furniture.
+la caisse|checkout|Il y a une longue file à la [caisse] du supermarché.|There's a long line at the supermarket checkout.
+le budget|budget|On compte chaque dollar pour respecter notre [budget].|We count every dollar to stick to our budget.
+# Famille et relations|Family and relationships
+le beau-frère|brother-in-law|Le mari de ma sœur est mon [beau-frère].|My sister's husband is my brother-in-law.
+le mariage|wedding|Deux cents invités ont dansé à leur [mariage].|Two hundred guests danced at their wedding.
+se disputer|to argue|Ils adorent [se disputer], puis ils font la paix.|They love to argue, then they make up.
+élever|to raise|Ce n'est pas facile d'[élever] trois enfants.|It isn't easy to raise three children.
+la confiance|trust|Il a menti, et j'ai perdu [confiance] en lui.|He lied, and I lost trust in him.
+célibataire|single|Elle n'est pas mariée, elle est [célibataire] et très heureuse.|She isn't married, she's single and very happy.
+la naissance|birth|Ils annoncent la [naissance] de leur petite fille.|They're announcing the birth of their little girl.
+l'amitié|friendship|Leur [amitié] dure depuis l'école primaire.|Their friendship has lasted since elementary school.
+les proches|loved ones|En cas de problème, on appelle d'abord ses [proches].|When there's a problem, you call your loved ones first.
+rompre|to break up|Elle a décidé de [rompre] avec son petit ami par message.|She decided to break up with her boyfriend by text.
+le conjoint|spouse, partner|Sur le formulaire, écrivez le nom de votre [conjoint].|On the form, write your spouse's name.
+s'entendre|to get along|Mes deux chats n'arrivent pas à [s'entendre].|My two cats can't get along.
+# Culture et loisirs|Culture and leisure
+l'exposition|exhibition|Le musée présente une [exposition] de photos.|The museum is presenting a photo exhibition.
+le spectacle|show|Le [spectacle] commence, éteignez vos téléphones.|The show is starting, turn off your phones.
+le patrimoine|heritage|Cette vieille église fait partie du [patrimoine].|This old church is part of our heritage.
+le roman|novel|Son premier [roman] raconte une histoire d'amour en 400 pages.|Her first novel tells a love story in 400 pages.
+l'œuvre|work of art|Cette [œuvre] de Riopelle vaut des millions.|This work by Riopelle is worth millions.
+la scène|stage|Le comédien monte sur [scène] et oublie son texte.|The actor walks on stage and forgets his lines.
+l'entraînement|training, practice|L'équipe a un [entraînement] trois fois par semaine avant le match.|The team has practice three times a week before the game.
+la peinture|painting|Elle suit un cours de [peinture] et ses mains sont pleines de bleu.|She's taking a painting class and her hands are covered in blue.
+le loisir|hobby|Le jardinage est son [loisir] préféré le week-end.|Gardening is his favourite weekend hobby.
+gagner|to win|Notre équipe va [gagner] le match, c'est sûr.|Our team is going to win the game, for sure.
+le conte|tale|Avant de dormir, elle lit un [conte] à son fils.|Before bed, she reads her son a tale.
+l'artiste|artist|L'[artiste] signe son tableau en bas à droite.|The artist signs the painting at the bottom right.
+# Justice et société|Law and society
+le vol à l'étalage|shoplifting|Il a caché un parfum sous son manteau : c'est un [vol à l'étalage].|He hid a perfume under his coat: that's shoplifting.
+l'amende|fine|J'ai reçu une [amende] de 80 dollars pour stationnement interdit.|I got an 80-dollar fine for illegal parking.
+le témoin|witness|Le [témoin] a vu toute la scène de sa fenêtre.|The witness saw the whole scene from the window.
+l'avocat|lawyer|Son [avocat] parle à sa place devant le juge.|His lawyer speaks for him before the judge.
+la loi|law|La nouvelle [loi] interdit de fumer dans les parcs.|The new law bans smoking in parks.
+porter plainte|to press charges|On a volé mon vélo, je vais [porter plainte] à la police.|My bike was stolen, I'm going to file a complaint with the police.
+voter|to vote|À 18 ans, on a le droit de [voter] aux élections.|At 18, you have the right to vote in elections.
+l'égalité|equality|Elles demandent l'[égalité] entre les hommes et les femmes.|They're demanding equality between men and women.
+le citoyen|citizen|Chaque [citoyen] a des droits et des devoirs.|Every citizen has rights and duties.
+la preuve|proof, evidence|Sans [preuve], on ne peut pas l'accuser.|Without evidence, you can't accuse him.
+le maire|mayor|Le [maire] de la ville a inauguré le nouveau pont.|The city's mayor opened the new bridge.
+la pauvreté|poverty|Cette association lutte contre la [pauvreté] et distribue des repas.|This organization fights poverty and hands out meals.
+# Services et immigration|Services and immigration
+le formulaire|form|Remplissez ce [formulaire] en lettres majuscules.|Fill in this form in capital letters.
+la demande|application|Votre [demande] de visa sera traitée en six semaines.|Your visa application will be processed in six weeks.
+le guichet|counter, wicket|Prenez un numéro et attendez votre tour au [guichet].|Take a number and wait your turn at the counter.
+la pièce d'identité|ID|Montrez une [pièce d'identité] avec photo.|Show a piece of photo ID.
+le délai|time limit, wait|Le [délai] est de dix jours, après il sera trop tard.|The time limit is ten days, after that it will be too late.
+accueillir|to welcome|Le quartier organise une fête pour [accueillir] les nouveaux arrivants.|The neighbourhood is throwing a party to welcome newcomers.
+s'intégrer|to integrate|Parler la langue aide à [s'intégrer] dans un nouveau pays.|Speaking the language helps you integrate in a new country.
+le courrier|mail|Le facteur apporte le [courrier] chaque matin.|The mail carrier brings the mail every morning.
+la file d'attente|line, queue|Il y a cinquante personnes dans la [file d'attente].|There are fifty people in line.
+renouveler|to renew|Ma carte expire en mars, je dois la [renouveler].|My card expires in March, I have to renew it.
+gratuit|free|C'est [gratuit], vous n'avez rien à payer.|It's free, you have nothing to pay.
+la citoyenneté|citizenship|Elle a prêté serment et obtenu la [citoyenneté] canadienne.|She took the oath and obtained Canadian citizenship.

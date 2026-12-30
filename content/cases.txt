@@ -1,0 +1,83 @@
+@case jambon|B|Le jambon disparu|Food, family|1
+@intro Un jambon entier a disparu de la cuisine de Mme Bouchard. Elle accuse le chat. Le chat ne fait aucun commentaire. // A whole ham has vanished from Mrs. Bouchard's kitchen. She blames the cat. The cat has no comment.
+@ev note|Note sur le frigo|Jambon de trois kilos, {payé|paid for} hier. On ne touche pas. Huguette. // Three-kilo ham, paid for yesterday. Hands off. Huguette.
+@ev photo|Photo de 13 h 10|Poutine {dort|is sleeping} sur le radiateur de l'entrée. Il dort depuis ce matin. // Poutine is sleeping on the entrance radiator. He's been asleep since this morning.
+@ev audio|À travers le mur|R: Sofiane ! Je t'ai vu sortir de chez Huguette. C'est ton {colis|parcel}, sous ton bras ? // Sofiane! I saw you coming out of Huguette's. Is that your parcel under your arm?
+@witness S
+Moi ? J'ai passé la journée devant mon {écran|screen}. // Me? I spent the day in front of my screen.
+J'ai seulement mangé des céréales, comme d'habitude. // I only ate cereal, as usual.
+*audio Je ne suis pas entré chez Mme Bouchard aujourd'hui. // I didn't go into Mrs. Bouchard's place today.
+D'ailleurs, je suis presque {végétarien|vegetarian}. // Besides, I'm almost a vegetarian.
+@win Le colis de Sofiane était chez Mme Bouchard… et il est maintenant sur sa table, à côté d'un os. // Sofiane's parcel was at Mrs. Bouchard's… and now it's on his table, next to a bone.
+S: D'accord. J'avais faim, il était là, on s'est regardés. Je vais lui en {racheter|buy again} un. // OK. I was hungry, it was there, we looked at each other. I'll buy her another one.
+B: Il fallait me le dire, mon petit ! Je t'aurais donné la {moutarde|mustard}. // You should have told me, dear! I'd have given you the mustard.
+
+@case bruit|R|Musique à minuit|Neighbours, leisure|2
+@intro Robert Simard, du 2, ancien chauffeur d'autobus, a déposé trois plaintes pour bruit. Contre tout le monde. // Robert Simard in number 2, a former bus driver, has filed three noise complaints. Against everyone.
+@ev letter|Lettre de plainte|Il y a de la musique toutes les nuits. Je {me plains|am complaining} officiellement. R. Simard. // There's music every night. I'm officially complaining. R. Simard.
+@ev audio|À travers le mur|J: Monsieur Simard ! Il est minuit ! Votre accordéon {réveille|wakes up} tout l'étage ! // Mr. Simard! It's midnight! Your accordion is waking up the whole floor!
+@ev flyer|Affiche dans l'entrée|{Concours|Contest} d'accordéon du quartier, samedi à 14 h. Inscription gratuite. // Neighbourhood accordion contest, Saturday at 2 p.m. Free registration.
+@witness R
+J'ai conduit l'autobus 55 pendant trente ans. Le {bruit|noise}, je connais. // I drove the number 55 bus for thirty years. I know about noise.
+Le soir, je lis le journal dans ma cuisine. // In the evening I read the paper in my kitchen.
+*audio La nuit, chez moi, c'est le silence total. // At night, my place is completely silent.
+Ce sont sûrement les jeunes du 5. // It's surely the young people in number 5.
+@win La musique vient de chez lui. Il s'est plaint de son propre accordéon pour que personne ne le soupçonne. // The music is coming from his place. He complained about his own accordion so nobody would suspect him.
+R: Je {répète|am rehearsing} pour samedi. Ma femme adorait cette chanson. // I'm rehearsing for Saturday. My wife loved this song.
+J: Alors jouez à dix-neuf heures, et laissez la porte ouverte. On veut l'entendre. // Then play at seven, and leave the door open. We want to hear it.
+
+@case eau|J|La goutte d'eau|Housing, insurance|3
+@intro Il pleut dans la cuisine du 2. Dehors, il fait moins quinze. L'eau vient donc d'en haut. // It's raining in number 2's kitchen. Outside it's minus fifteen. So the water is coming from above.
+@ev photo|Photo du plafond|Le {plafond|ceiling} du 2 est mouillé, juste sous la salle de bain du 4. // The ceiling in number 2 is wet, right below number 4's bathroom.
+@ev story|Vidéo de Julie, hier 20 h|Un long {bain|bath} chaud, un bon roman, et personne ne me parle. Le bonheur. // A long hot bath, a good novel, and nobody talking to me. Bliss.
+@ev bill|Facture du plombier|{Réparation|Repair} au sous-sol, mardi dernier. Tout fonctionne. // Repair in the basement, last Tuesday. Everything works.
+@witness J
+J'enseigne à trente enfants de sept ans. Rien ne me fait peur. // I teach thirty seven-year-olds. Nothing scares me.
+Hier, j'ai corrigé des {dictées|dictation exercises} jusqu'à dix-neuf heures. // Yesterday I marked dictations until seven.
+*story Je n'ai pas utilisé d'eau hier soir. // I didn't use any water last night.
+Le {plombier|plumber} est venu la semaine dernière. // The plumber came last week.
+@win Julie s'est endormie dans son bain, avec son roman. L'eau a continué sans elle. // Julie fell asleep in her bath with her novel. The water carried on without her.
+J: Le chapitre était ennuyeux ! Mon {assurance|insurance} va payer le plafond. // The chapter was boring! My insurance will pay for the ceiling.
+R: Gardez l'argent. Prêtez-moi plutôt le roman. // Keep the money. Lend me the novel instead.
+
+@case reunion|N|En réunion|Work, family|4
+@intro Nadia Benali travaille de la maison. Son patron t'appelle : il entend un chien pendant les réunions. Les chiens sont interdits dans l'immeuble. // Nadia Benali works from home. Her boss calls you: he hears a dog in meetings. Dogs aren't allowed in the building.
+@ev audio|Message vocal du patron|P: Bonjour, ici le {patron|boss} de Mme Benali. Ce matin, pendant la réunion, son chien a voté contre le {budget|budget}. // Hello, this is Ms. Benali's boss. This morning, during the meeting, her dog voted against the budget.
+@ev drawing|Dessin d'Adam, 7 ans|Ma famille : maman, moi, et Biscuit. Biscuit a quatre pattes. // My family: Mom, me, and Biscuit. Biscuit has four legs.
+@ev rule|Règlement|Article 12 : les chiens sont {interdits|forbidden}, sauf avec l'accord du propriétaire. // Section 12: dogs are forbidden, except with the owner's agreement.
+@witness N
+J'ai un {horaire|schedule} très chargé : quatre réunions avant midi. // I have a very busy schedule: four meetings before noon.
+Mon patron entend très bien. Trop bien, même. // My boss hears very well. Too well, even.
+*drawing Biscuit ? C'est le nom de mon {ordinateur|computer}. // Biscuit? That's the name of my computer.
+Mon fils a beaucoup d'imagination. // My son has a lot of imagination.
+@win Un ordinateur à quatre pattes ? Biscuit sort de derrière le canapé et s'assoit sur ton pied. // A computer with four legs? Biscuit comes out from behind the couch and sits on your foot.
+N: On l'a {adopté|adopted} au refuge. Adam ne faisait plus de cauchemars. Vous allez nous mettre dehors ? // We adopted him from the shelter. Adam stopped having nightmares. Are you going to throw us out?
+B: Avec l'accord du propriétaire, c'est écrit ! Et le propriétaire a bon cœur. N'est-ce pas ? // With the owner's agreement, it says so! And the owner has a good heart. Isn't that right?
+
+@case bacs|R|La guerre des bacs|Environment, city life|5
+@intro La Ville menace l'immeuble d'une amende : quelqu'un met n'importe quoi dans le bac bleu. // The city is threatening the building with a fine: someone is putting anything and everything in the blue bin.
+@ev letter|Avis de la Ville|Vos {bacs|bins} de {recyclage|recycling} contiennent des déchets. {Amende|Fine} possible : 300 dollars. // Your recycling bins contain garbage. Possible fine: 300 dollars.
+@ev photo|Photo du bac bleu|Dans le bac : un {grille-pain|toaster}, une chaussure et un journal ouvert à la page des autobus. // In the bin: a toaster, a shoe, and a newspaper open to the bus page.
+@ev audio|À travers le mur|N: Monsieur Simard, encore un café ? C'est votre cinquième {capsule|pod} aujourd'hui ! // Mr. Simard, another coffee? That's your fifth pod today!
+@witness R
+Je {trie|sort} mes déchets depuis 1990. Avant la mode. // I've been sorting my garbage since 1990. Before it was in fashion.
+Le verre ici, le papier là, le {compost|compost} dehors. C'est simple. // Glass here, paper there, compost outside. It's simple.
+*audio Et je ne bois jamais de café, c'est mauvais pour le cœur. // And I never drink coffee, it's bad for the heart.
+Regardez plutôt chez les jeunes. Ils {gaspillent|waste} tout. // Look at the young people instead. They waste everything.
+@win Les capsules viennent de chez Robert. Trente ans d'autobus, trente ans de café. // The pods are Robert's. Thirty years of buses, thirty years of coffee.
+R: Je pensais que tout le métal allait dans le bleu. Personne ne m'a {expliqué|explained}. // I thought all metal went in the blue one. Nobody explained it to me.
+S: Je vais faire une affiche. Avec des dessins. Et peut-être un petit autobus. // I'll make a poster. With drawings. And maybe a little bus.
+
+@case papiers|C|Une lettre du gouvernement|Immigration, education|6
+@intro Carlos Mendoza, du 8, apprend le français depuis dix mois. Il a reçu une lettre officielle et il ne sort plus de chez lui. // Carlos Mendoza in number 8 has been learning French for ten months. He received an official letter and no longer leaves his apartment.
+@ev letter|La lettre, page 1|Nous avons le plaisir de vous informer que votre {demande|application} est {acceptée|approved}. // We are pleased to inform you that your application has been approved.
+@ev card|Carte de la bibliothèque|C. Mendoza a emprunté : « Conjuguer sans pleurer », trois fois. // C. Mendoza borrowed: "Conjugating Without Crying," three times.
+@ev audio|À travers le mur|C: Je répète : je suis, tu es, il est. Demain, j'ai mon {examen|exam}. // I repeat: I am, you are, he is. Tomorrow I have my exam.
+@witness C
+Je suis des cours du soir au {centre communautaire|community centre}. // I'm taking evening classes at the community centre.
+J'étais {ingénieur|engineer} en Colombie. Ici, je livre des pizzas, pour l'instant. // I was an engineer in Colombia. Here I deliver pizzas, for now.
+*letter La lettre dit que le gouvernement {refuse|is refusing} ma demande. // The letter says the government is refusing my application.
+Alors je prépare mes valises, tranquillement. // So I'm quietly packing my bags.
+@win « Nous avons le plaisir » : la lettre dit oui ! Carlos avait lu « acceptée » comme « exceptée ». // "We are pleased": the letter says yes! Carlos had read "accepted" as "excepted."
+C: Je reste ? Je reste ! Attendez, je dois {annuler|cancel} un camion. // I'm staying? I'm staying! Wait, I have to cancel a truck.
+B: Tout le monde chez moi à dix-huit heures. J'ai un jambon neuf. // Everyone at my place at six. I have a brand-new ham.

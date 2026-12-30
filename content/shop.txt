@@ -1,0 +1,103 @@
+@seller Mme Roy|F2|lamp|La lampe du capitaine|80
+@tag Fabriquée en 1962 // Made in 1962
+@tag Prise {électrique|electric} d'origine // Original electrical plug
+@tag Une petite {fissure|crack} au pied // A small crack in the base
+Bonjour ! Cette lampe vient d'un bateau. Mon grand-père était capitaine. // Hello! This lamp comes from a ship. My grandfather was a captain.
+*1 Il l'a {achetée|bought} en 1920, à Halifax. // He bought it in 1920, in Halifax.
+Elle fonctionne encore, vous pouvez essayer. // It still works, you can try it.
+@deal Alors, on dit 80 dollars ? // So, shall we say 80 dollars?
++ Elle a une fissure au pied, donc je vous propose 50. // It has a crack in the base, so I'm offering you 50.
+- Elle est très belle, donc je vous propose 50. // It's very beautiful, so I'm offering you 50.
+- Votre grand-père est un menteur. // Your grandfather is a liar.
+@out Bon, bon. C'était peut-être mon oncle. Et peut-être un {pédalo|pedal boat}. // Fine, fine. Maybe it was my uncle. And maybe a pedal boat.
+
+@seller Un étudiant pressé|M2|typewriter|La machine à écrire|60
+@tag {Clavier|Keyboard} français complet // Complete French keyboard
+@tag Vendue avec sa {valise|case} // Sold with its case
+@tag Il manque la lettre W // The letter W is missing
+Salut, je déménage samedi et je n'ai plus de place. // Hi, I'm moving on Saturday and I have no more room.
+Elle marche bien. Bon, il manque une {touche|key}, je préfère vous le dire. // It works well. Well, one key is missing, I'd rather tell you.
+J'ai écrit trois romans dessus. Aucun n'est terminé. // I wrote three novels on it. None are finished.
+@deal Soixante dollars, et je vous laisse le papier. // Sixty dollars, and I'll leave you the paper.
+- Je n'aime pas les romans, donc 40. // I don't like novels, so 40.
++ Comme il manque une touche, je peux vous donner 45. // Since a key is missing, I can give you 45.
+- Vous êtes pressé, alors c'est gratuit ? // You're in a hurry, so it's free?
+@out Marché conclu ! De toute façon, personne n'utilise le W en français. // Deal! Anyway, nobody uses W in French.
+
+@seller M. Lavoie|M3|skates|Les patins de champion|120
+@tag Pointure 36, pour {enfant|child} // Size 36, for a child
+@tag {Lames|Blades} presque neuves // Blades almost new
+@tag Étiquette d'un magasin de Laval // Label from a store in Laval
+Regardez bien ces {patins|skates}. Ils ont gagné trois championnats. // Take a good look at these skates. They won three championships.
+*1 C'étaient les miens, quand j'étais joueur {professionnel|professional}, à trente ans. // They were mine, when I was a professional player, at thirty.
+Je les vends à cause de mon dos. // I'm selling them because of my back.
+@deal Cent vingt. C'est le prix de la gloire. // A hundred and twenty. That's the price of glory.
++ Ce sont des patins d'enfant. Je vous en offre 30. // These are children's skates. I'm offering you 30 for them.
+- Je ne sais pas patiner, donc 30. // I can't skate, so 30.
+- D'accord, mais je veux aussi le championnat. // OK, but I want the championship too.
+@out D'accord, ils étaient à mon fils. Il a gagné… une médaille de {participation|participation}. // All right, they were my son's. He won… a participation medal.
+
+@seller Mme Fortin|F3|clock|L'horloge silencieuse|90
+@tag Elle retarde de dix minutes // It runs ten minutes slow
+@tag Bois de {chêne|oak} // Oak wood
+@tag {Garantie|Warranty} expirée en 1988 // Warranty expired in 1988
+Cette {horloge|clock} appartenait à ma mère. Je l'entends dans mes rêves. // This clock belonged to my mother. I hear it in my dreams.
+Elle retarde un peu. Ma mère aussi, d'ailleurs. // It runs a little slow. So did my mother, by the way.
+J'aimerais qu'elle aille chez quelqu'un de gentil. // I'd like it to go to someone kind.
+@deal Je pensais à 90 dollars, si vous en prenez soin. // I was thinking 90 dollars, if you take care of it.
+- Ma mère a une plus belle horloge. // My mother has a nicer clock.
++ J'en prendrai soin, mais il faut la réparer. 70 ? // I'll take care of it, but it needs repair. 70?
+- Dix minutes de retard, c'est dix dollars. // Ten minutes slow, that's ten dollars.
+@out Soixante-dix, et vous la {remontez|wind up} chaque dimanche. Promis ? // Seventy, and you wind it every Sunday. Promise?
+
+@seller Un monsieur en cravate|M4|vase|Le vase impérial|400
+@tag Sous le vase : « Va au {lave-vaisselle|dishwasher} » // Under the vase: "Dishwasher safe"
+@tag Aucune fissure // No cracks
+@tag Un reste d'étiquette : 14,99 $ // Remains of a price tag: $14.99
+Vous avez devant vous une pièce de musée, chère personne. // You have before you a museum piece, my dear.
+*1 Ce vase a été fait à la main il y a trois cents ans. // This vase was handmade three hundred years ago.
+Je m'en sépare avec {douleur|pain}. // I part with it in sorrow.
+@deal Quatre cents dollars. Je pleure déjà. // Four hundred dollars. I'm already crying.
+- Je n'ai que 390 dollars. // I only have 390 dollars.
+- Il est trop vieux pour moi. // It's too old for me.
++ Il va au lave-vaisselle. Dix dollars, et séchez vos larmes. // It's dishwasher safe. Ten dollars, and dry your tears.
+@out Dix dollars ! Bon. Avez-vous un {sac|bag} ? // Ten dollars! Fine. Do you have a bag?
+
+@seller Alice, 9 ans|F4|bear|L'ours en mission|15
+@tag Un œil {recousu|sewn back on} // One eye sewn back on
+@tag Une odeur de confiture // A smell of jam
+@tag Un prénom sur l'étiquette : Alice // A first name on the label: Alice
+Bonjour. Je vends mon ours parce que je suis grande maintenant. // Hello. I'm selling my bear because I'm big now.
+Il s'appelle Colonel. Il a {perdu|lost} un œil à la guerre du jardin. // His name is Colonel. He lost an eye in the garden war.
+C'est pour acheter un cadeau à ma sœur. Elle est à l'{hôpital|hospital}. // It's to buy a present for my sister. She's in the hospital.
+@deal Quinze dollars. Ou dix-sept, si vous êtes riche. // Fifteen dollars. Or seventeen, if you're rich.
++ Voici 20 dollars, et je te prête Colonel tous les week-ends. // Here's 20 dollars, and I'll lend you Colonel every weekend.
+- Il sent la confiture, donc 5 dollars. // He smells of jam, so 5 dollars.
+- Les ours ne parlent pas français. // Bears don't speak French.
+@out Marché conclu. Il aime dormir du côté de la {fenêtre|window}. // Deal. He likes sleeping on the window side.
+
+@seller Un touriste perdu|M5|camera|L'appareil photo|150
+@tag Il y a encore un {film|roll of film} à l'intérieur // There's still a roll of film inside
+@tag Gravé : « Pour Odette, 1987 » // Engraved: "For Odette, 1987"
+@tag Objectif {rayé|scratched} // Scratched lens
+J'ai trouvé cet appareil au {marché aux puces|flea market}, dimanche dernier. // I found this camera at the flea market last Sunday.
+*2 Il n'y a rien d'écrit dessus, j'ai bien {vérifié|checked}. // There's nothing written on it, I checked carefully.
+Je rentre en Belgique demain, alors je vends vite. // I'm going back to Belgium tomorrow, so I'm selling fast.
+@deal Cent cinquante ? L'objectif est superbe. // A hundred and fifty? The lens is superb.
+- L'objectif est superbe, donc 100. // The lens is superb, so 100.
++ L'objectif est rayé et il appartenait à ma famille. 60. // The lens is scratched and it belonged to my family. 60.
+- Je vous échange l'appareil contre un {parapluie|umbrella}. // I'll trade you the camera for an umbrella.
+@out Odette, c'est votre tante ? Prenez-le. Et faites {développer|develop} le film. // Odette is your aunt? Take it. And get the film developed.
+
+@seller Gérard Lemieux|G|cane|La canne de Gérard|0
+@tag Le {pommeau|knob} se dévisse // The knob unscrews
+@tag À l'intérieur : une petite clé // Inside: a small key
+@tag Gravé : « Brocante, porte arrière » // Engraved: "Shop, back door"
+Je vous l'offre, en signe d'{amitié|friendship}. Oublions nos petits différends. // I'm giving it to you, as a sign of friendship. Let's forget our little differences.
+*2 Elle est vide, bien sûr. Une simple canne en bois. // It's empty, of course. A simple wooden cane.
+Je n'en ai plus besoin, je marche très bien. // I don't need it anymore, I walk very well.
+@deal Alors, on fait la paix ? // So, shall we make peace?
+- Merci, elle est très belle. // Thank you, it's very beautiful.
++ Merci. Je garde la canne, et surtout la clé. // Thank you. I'll keep the cane, and especially the key.
+- Je préfère les parapluies. // I prefer umbrellas.
+@out La clé ? Quelle clé ? … Excusez-moi, j'ai un {rendez-vous|appointment}. // The key? What key? …Excuse me, I have an appointment.

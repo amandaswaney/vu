@@ -1,0 +1,1782 @@
+[
+{
+"id": "B031",
+"type": "announce",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Votre attention, s'il vous plaît. Le train numéro 64 à destination de Québec, prévu à dix heures quinze, partira finalement de la voie 8, et non de la voie 3. Le départ est retardé d'environ vingt minutes. Nous nous excusons pour ce contretemps."
+]
+],
+"q": "Que dit cette annonce ?",
+"o": [
+"Le train partira de la voie 3, à dix heures quinze comme prévu.",
+"Les passagers doivent changer de train à Québec.",
+"Le train partira d'une autre voie, avec un peu de retard.",
+"Le train pour Québec est annulé pour toute la journée."
+],
+"a": 2,
+"e": "Two track numbers are heard: \"finalement\" introduces the new one (8). There is a 20-minute delay, not a cancellation."
+},
+{
+"id": "B032",
+"type": "announce",
+"lv": "A2",
+"lines": [
+[
+"N",
+"Chers clients, notre magasin fermera ses portes dans quinze minutes. Nous vous invitons à vous diriger vers les caisses. Les caisses libre-service fermeront à vingt et une heures précises. Merci de votre visite et à bientôt."
+]
+],
+"q": "Pourquoi fait-on cette annonce ?",
+"o": [
+"Il y a des soldes ce soir.",
+"Les caisses libre-service sont en panne.",
+"Le magasin ouvre plus tard demain.",
+"Le magasin va bientôt fermer."
+],
+"a": 3,
+"e": "Closing in fifteen minutes; customers should head to the tills."
+},
+{
+"id": "B033",
+"type": "announce",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Mesdames et messieurs, en raison de travaux sur la ligne orange, le service est interrompu entre les stations Berri-UQAM et Jean-Talon jusqu'à la fin de la soirée. Des autobus de remplacement circulent toutes les cinq minutes à partir de la sortie Saint-Denis."
+]
+],
+"q": "Que doivent faire les passagers ?",
+"o": [
+"Acheter un nouveau billet.",
+"Attendre la fin des travaux sur le quai.",
+"Changer de ligne à Jean-Talon.",
+"Prendre un autobus de remplacement."
+],
+"a": 3,
+"e": "Service is interrupted; replacement buses run every five minutes from the Saint-Denis exit."
+},
+{
+"id": "B034",
+"type": "announce",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Avis aux usagers de la piscine municipale : en raison d'un entretien imprévu, le bassin principal restera fermé ce samedi. Le petit bassin et le spa demeurent accessibles aux heures habituelles. Les cours de natation pour adultes sont reportés à la semaine prochaine."
+]
+],
+"q": "Qu'est-ce qui est fermé samedi ?",
+"o": [
+"Le spa.",
+"Toute la piscine.",
+"Le petit bassin.",
+"Le bassin principal."
+],
+"a": 3,
+"e": "Only the main pool is closed; the small pool and spa stay open."
+},
+{
+"id": "B035",
+"type": "announce",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Votre attention. Un enfant de six ans, prénommé Lucas, attend ses parents au comptoir du service à la clientèle, au rez-de-chaussée, près de l'entrée principale. Il porte un manteau rouge. Merci de vous présenter au comptoir."
+]
+],
+"q": "Pourquoi fait-on cette annonce ?",
+"o": [
+"Un enfant a perdu ses parents.",
+"Le service à la clientèle déménage.",
+"Un manteau rouge a été trouvé.",
+"Une activité pour enfants commence."
+],
+"a": 0,
+"e": "The red coat is a detail describing the child, who is waiting for his parents."
+},
+{
+"id": "B036",
+"type": "announce",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Passagers du vol AC 852 à destination de Vancouver : l'embarquement, initialement prévu à la porte 12, aura lieu à la porte 27. Nous commencerons l'embarquement dans dix minutes par les passagers ayant besoin d'assistance et les familles avec de jeunes enfants."
+]
+],
+"q": "Que change cette annonce ?",
+"o": [
+"La destination du vol.",
+"L'heure de départ.",
+"La porte d'embarquement.",
+"Le numéro du vol."
+],
+"a": 2,
+"e": "Gate 12 was the original; the new gate is 27. Nothing else changes."
+},
+{
+"id": "B037",
+"type": "announce",
+"lv": "B1",
+"lines": [
+[
+"N",
+"La bibliothèque rappelle à ses abonnés qu'à partir du premier novembre, il ne sera plus nécessaire de payer de frais de retard pour les livres pour enfants. Les frais restent en vigueur pour les DVD et les jeux vidéo."
+]
+],
+"q": "Selon l'annonce, qu'est-ce qui change ?",
+"o": [
+"La bibliothèque ne prête plus de DVD.",
+"Plus de frais de retard pour tous les documents.",
+"La bibliothèque ferme en novembre.",
+"Plus de frais de retard pour les livres pour enfants."
+],
+"a": 3,
+"e": "Late fees disappear only for children's books; they stay for DVDs and video games."
+},
+{
+"id": "B038",
+"type": "announce",
+"lv": "A2",
+"lines": [
+[
+"N",
+"Bienvenue au marché Jean-Talon. Aujourd'hui, nos producteurs de pommes vous offrent une dégustation gratuite de cidre, à l'allée centrale, de onze heures à quatorze heures. Bonne visite !"
+]
+],
+"q": "Qu'est-ce qui est offert ?",
+"o": [
+"Un repas du midi.",
+"Une visite guidée.",
+"Une dégustation de cidre.",
+"Des pommes gratuites."
+],
+"a": 2,
+"e": "The apple growers offer a free cider tasting, not free apples."
+},
+{
+"id": "B039",
+"type": "announce",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Avis aux résidents : la collecte des ordures prévue lundi, jour férié, aura lieu mardi. La collecte du recyclage n'est pas modifiée et se fera mercredi comme d'habitude. Merci de sortir vos bacs la veille au soir."
+]
+],
+"q": "Quand les ordures seront-elles ramassées cette semaine ?",
+"o": [
+"Lundi.",
+"Mercredi.",
+"Mardi.",
+"Dimanche soir."
+],
+"a": 2,
+"e": "Monday is a holiday, so garbage moves to Tuesday. Wednesday is recycling."
+},
+{
+"id": "B040",
+"type": "announce",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Mesdames et messieurs, le spectacle reprendra dans cinq minutes. Nous vous rappelons qu'il est interdit de photographier ou de filmer pendant la représentation. Veuillez éteindre vos téléphones cellulaires. Merci."
+]
+],
+"q": "Où entend-on cette annonce ?",
+"o": [
+"Dans la salle d'attente d'un aéroport.",
+"Dans une salle de spectacle.",
+"Sur le quai d'une gare.",
+"Dans un grand magasin."
+],
+"a": 1,
+"e": "\"Le spectacle reprendra\", \"la représentation\": an intermission in a theatre."
+},
+{
+"id": "B041",
+"type": "announce",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Vous êtes bien au centre de service municipal. En raison du grand nombre d'appels, le temps d'attente est actuellement d'environ vingt minutes. Pour un permis de stationnement, vous pouvez aussi faire votre demande en ligne sur notre site, sans attendre."
+]
+],
+"q": "Que conseille le message ?",
+"o": [
+"Envoyer un courriel.",
+"Rappeler dans vingt minutes.",
+"Faire la demande de permis en ligne.",
+"Se présenter au centre de service."
+],
+"a": 2,
+"e": "The wait is about 20 minutes; the message suggests applying online instead."
+},
+{
+"id": "B042",
+"type": "announce",
+"lv": "A2",
+"lines": [
+[
+"N",
+"Chers voyageurs, le wagon-restaurant est maintenant ouvert. Vous y trouverez des sandwichs, des salades et des boissons chaudes. Il est situé au centre du train, voiture numéro quatre."
+]
+],
+"q": "Où se trouve le wagon-restaurant ?",
+"o": [
+"À l'avant du train.",
+"Dans la voiture numéro 2.",
+"À l'arrière du train.",
+"Dans la voiture numéro 4."
+],
+"a": 3,
+"e": "In the middle of the train, car number four."
+},
+{
+"id": "B043",
+"type": "announce",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Information importante pour les parents : en raison de la tempête de neige annoncée, toutes les écoles du centre de services scolaire seront fermées demain. Les services de garde resteront toutefois ouverts pour les parents qui travaillent."
+]
+],
+"q": "Qu'est-ce qui restera ouvert demain ?",
+"o": [
+"Les services de garde.",
+"Les écoles.",
+"Rien du tout.",
+"Les bureaux administratifs."
+],
+"a": 0,
+"e": "Schools close; daycare services stay open (\"toutefois\")."
+},
+{
+"id": "B044",
+"type": "announce",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Votre attention, s'il vous plaît. Le propriétaire d'une voiture grise, plaque d'immatriculation commençant par K-L-P, est prié de se présenter à l'accueil. Ses phares sont restés allumés."
+]
+],
+"q": "Pourquoi demande-t-on au propriétaire de venir ?",
+"o": [
+"Sa voiture a été accidentée.",
+"Il a oublié d'éteindre ses phares.",
+"Sa voiture gêne la sortie.",
+"Il a gagné un prix."
+],
+"a": 1,
+"e": "His headlights are still on."
+},
+{
+"id": "B045",
+"type": "announce",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Bonjour et bienvenue au Musée des beaux-arts. Les visites guidées en français commencent toutes les heures au premier étage. La visite de quatorze heures est complète ; nous vous invitons à vous inscrire pour celle de quinze heures."
+]
+],
+"q": "Que doit faire un visiteur qui veut une visite guidée cet après-midi ?",
+"o": [
+"Réserver en ligne pour demain.",
+"Se présenter à 14 h.",
+"S'inscrire pour la visite de 15 h.",
+"Monter au deuxième étage."
+],
+"a": 2,
+"e": "The 2 p.m. tour is full; visitors should sign up for 3 p.m."
+},
+{
+"id": "B046",
+"type": "announce",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Mesdames et messieurs, nous allons bientôt atterrir à Montréal. La température au sol est de moins douze degrés. Veuillez attacher vos ceintures et remettre votre siège en position verticale. Les toilettes sont maintenant fermées."
+]
+],
+"q": "Que se passe-t-il ?",
+"o": [
+"Le service de repas commence.",
+"L'avion vient de décoller.",
+"L'avion va bientôt atterrir.",
+"Le vol est retardé à cause du froid."
+],
+"a": 2,
+"e": "\"Nous allons bientôt atterrir\": landing soon."
+},
+{
+"id": "B047",
+"type": "announce",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Avis aux clients : notre service de livraison à domicile est temporairement suspendu en raison d'un manque de personnel. Vous pouvez toujours commander en ligne et récupérer vos achats au comptoir, sans frais, dès le lendemain."
+]
+],
+"q": "Que peuvent faire les clients ?",
+"o": [
+"Payer des frais pour une livraison rapide.",
+"Se faire livrer le lendemain.",
+"Commander en ligne et récupérer au magasin.",
+"Commander seulement par téléphone."
+],
+"a": 2,
+"e": "Home delivery is suspended; online orders can be picked up free the next day."
+},
+{
+"id": "B048",
+"type": "announce",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Compte tenu de l'avertissement de chaleur extrême émis par Environnement Canada, la municipalité ouvre trois haltes climatisées jusqu'à jeudi. Les jeux d'eau des parcs prolongent leurs heures jusqu'à vingt-deux heures. Les personnes âgées sont invitées à s'hydrater régulièrement."
+]
+],
+"q": "Pourquoi la ville ouvre-t-elle des haltes climatisées ?",
+"o": [
+"Parce que les piscines sont fermées.",
+"À cause d'une panne d'électricité.",
+"Pour un festival d'été.",
+"À cause d'une forte chaleur."
+],
+"a": 3,
+"e": "An extreme heat warning; the splash pads even stay open later."
+},
+{
+"id": "B049",
+"type": "announce",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Bonjour à tous. La réunion d'équipe de ce matin est reportée à quatorze heures, dans la salle Laurier au troisième étage, car la salle habituelle est occupée par la formation des nouveaux employés."
+]
+],
+"q": "Pourquoi la réunion change-t-elle de salle ?",
+"o": [
+"Les nouveaux employés doivent y participer.",
+"Il y a des travaux au troisième étage.",
+"La salle habituelle est utilisée pour une formation.",
+"La salle Laurier est plus grande et plus calme."
+],
+"a": 2,
+"e": "The usual room is taken by new-employee training."
+},
+{
+"id": "B050",
+"type": "announce",
+"lv": "A2",
+"lines": [
+[
+"N",
+"Votre attention : l'autobus 51 ne s'arrête pas à la station Côte-des-Neiges aujourd'hui à cause d'un défilé. L'arrêt temporaire est situé un coin de rue plus loin, devant la pharmacie."
+]
+],
+"q": "Pourquoi l'autobus ne s'arrête-t-il pas à la station habituelle ?",
+"o": [
+"À cause d'un défilé.",
+"À cause d'une grève.",
+"À cause d'un accident.",
+"À cause de la neige."
+],
+"a": 0,
+"e": "A parade; the temporary stop is in front of the pharmacy."
+},
+{
+"id": "B051",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Bonjour madame Tremblay, ici Julie du garage Bérubé. Votre voiture est prête, mais on a remarqué que vos pneus d'hiver sont très usés. Rappelez-moi avant dix-sept heures si vous voulez qu'on les change avant que vous passiez la chercher."
+]
+],
+"q": "Pourquoi Julie appelle-t-elle ?",
+"o": [
+"Pour dire que la voiture n'est pas prête.",
+"Pour proposer de changer les pneus.",
+"Pour annoncer une facture plus élevée.",
+"Pour fixer un rendez-vous de réparation."
+],
+"a": 1,
+"e": "The car is ready; she offers to replace the worn winter tyres."
+},
+{
+"id": "B052",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Salut Karim, c'est Sophie. Pour ce soir, je ne pourrai pas passer te prendre, ma voiture est au garage. On se rejoint directement au restaurant ? Ça reste à dix-neuf heures trente. Texte-moi si ça te va."
+]
+],
+"q": "Que propose Sophie ?",
+"o": [
+"De se retrouver au restaurant.",
+"D'annuler le souper.",
+"D'aller ensemble en taxi.",
+"De changer l'heure du souper."
+],
+"a": 0,
+"e": "She can't pick him up, so they meet at the restaurant; the time stays 7:30."
+},
+{
+"id": "B053",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Bonjour, ici la clinique vétérinaire des Laurentides. Le rendez-vous de votre chien Max, prévu jeudi, doit être déplacé car la vétérinaire sera en formation. On vous propose vendredi matin ou lundi après-midi. Merci de nous rappeler."
+]
+],
+"q": "Pourquoi la clinique appelle-t-elle ?",
+"o": [
+"Pour rappeler un paiement.",
+"Pour annuler un rendez-vous.",
+"Pour déplacer un rendez-vous.",
+"Pour donner les résultats d'un examen."
+],
+"a": 2,
+"e": "The vet is in training Thursday; two new times are offered."
+},
+{
+"id": "B054",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Bonjour monsieur Diallo, c'est Mélanie Roy, des ressources humaines. Nous avons bien reçu votre candidature et nous aimerions vous rencontrer pour une entrevue la semaine prochaine. Pourriez-vous me rappeler pour choisir un moment ? Mon numéro est le 514 555-0187."
+]
+],
+"q": "Quel est le but de cet appel ?",
+"o": [
+"Fixer une entrevue d'embauche.",
+"Demander un CV.",
+"Proposer un poste sans entrevue.",
+"Refuser une candidature."
+],
+"a": 0,
+"e": "HR received his application and wants to set up an interview."
+},
+{
+"id": "B055",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Allô, c'est maman. Je voulais te dire que je ne viendrai pas dimanche finalement : j'ai attrapé un rhume et je ne veux pas le donner aux petits. On remet ça à la semaine prochaine ? Bisous."
+]
+],
+"q": "Pourquoi la mère ne viendra-t-elle pas dimanche ?",
+"o": [
+"Elle est enrhumée.",
+"Les enfants sont malades.",
+"Elle doit travailler.",
+"Elle n'a pas de voiture."
+],
+"a": 0,
+"e": "She caught a cold and doesn't want to pass it to the children."
+},
+{
+"id": "B056",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Bonjour, ici Patrick, le concierge de votre immeuble. Demain entre neuf heures et midi, l'eau sera coupée dans tout l'immeuble pour une réparation urgente. Pensez à faire des réserves ce soir. Merci de votre compréhension."
+]
+],
+"q": "Que va-t-il se passer demain matin ?",
+"o": [
+"L'ascenseur sera réparé.",
+"Le concierge visitera les appartements.",
+"L'eau sera coupée.",
+"L'électricité sera coupée."
+],
+"a": 2,
+"e": "Water cut from 9 to noon for an urgent repair."
+},
+{
+"id": "B057",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Bonjour, ici Nathalie, l'enseignante de Léa. Rien de grave, rassurez-vous. Léa a oublié son sac de sport à l'école et le gymnase sera fermé pour la fin de semaine. Si vous voulez le récupérer, je suis là jusqu'à seize heures."
+]
+],
+"q": "Pourquoi l'enseignante appelle-t-elle ?",
+"o": [
+"Léa a eu un problème de comportement.",
+"Léa s'est blessée au gymnase.",
+"Le cours de sport est annulé.",
+"Léa a oublié son sac de sport."
+],
+"a": 3,
+"e": "\"Rien de grave\": the gym bag was left at school."
+},
+{
+"id": "B058",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Bonsoir, c'est Thomas de l'agence de voyages. Votre vol pour Paris du douze mars a été modifié par la compagnie aérienne : le départ est maintenant à vingt-deux heures au lieu de dix-huit heures. Tout le reste est inchangé. Rappelez-moi si cela vous pose un problème."
+]
+],
+"q": "Qu'est-ce qui a changé ?",
+"o": [
+"L'heure de départ du vol.",
+"La destination.",
+"La date du vol.",
+"La compagnie aérienne."
+],
+"a": 0,
+"e": "Same date (12 March) and destination; departure moved from 6 p.m. to 10 p.m."
+},
+{
+"id": "B059",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Salut, c'est Inès. Merci encore pour ton aide au déménagement samedi ! Je voulais t'inviter à souper chez moi vendredi prochain pour te remercier. Dis-moi si tu as des allergies, je vais cuisiner un plat haïtien."
+]
+],
+"q": "Pourquoi Inès appelle-t-elle ?",
+"o": [
+"Pour annuler un repas.",
+"Pour demander une recette.",
+"Pour inviter son ami à souper.",
+"Pour demander de l'aide pour un déménagement."
+],
+"a": 2,
+"e": "The move already happened; she invites him to dinner to thank him."
+},
+{
+"id": "B060",
+"type": "voicemail",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Bonjour, ici le service de recouvrement de votre fournisseur d'électricité. Nous n'avons pas reçu votre dernier paiement, malgré notre rappel du mois dernier. Afin d'éviter des frais supplémentaires, veuillez régulariser votre situation d'ici le vingt du mois ou communiquer avec nous pour une entente de paiement."
+]
+],
+"q": "Que demande ce message ?",
+"o": [
+"De choisir un nouveau forfait moins cher avant le vingt.",
+"De payer une facture en retard ou de demander une entente.",
+"De mettre à jour son adresse et ses coordonnées bancaires.",
+"De confirmer un rendez-vous avec un technicien."
+],
+"a": 1,
+"e": "A missed payment: pay by the 20th or call to set up a payment plan."
+},
+{
+"id": "B061",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Bonjour, c'est la Bibliothèque Gabrielle-Roy. Le livre que vous avez réservé, « Kamouraska », est arrivé. Il vous attend au comptoir de prêt pendant sept jours. Après ce délai, il sera remis à la personne suivante sur la liste."
+]
+],
+"q": "Que doit faire la personne ?",
+"o": [
+"Venir chercher son livre dans les sept jours.",
+"Payer des frais de réservation au comptoir.",
+"Renouveler son abonnement avant sept jours.",
+"Rendre un livre en retard à la bibliothèque."
+],
+"a": 0,
+"e": "The reserved book is in; it waits seven days at the loans desk."
+},
+{
+"id": "B062",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Bonjour, ici Marc de l'équipe informatique. On doit installer une mise à jour sur votre ordinateur. Pouvez-vous le laisser allumé ce soir en partant, mais fermé à clé ? On s'en occupe pendant la nuit."
+]
+],
+"q": "Que demande Marc ?",
+"o": [
+"D'installer soi-même une mise à jour.",
+"De laisser l'ordinateur allumé ce soir.",
+"De changer son mot de passe.",
+"D'apporter l'ordinateur au service informatique."
+],
+"a": 1,
+"e": "Leave the computer on (but locked) tonight for an overnight update."
+},
+{
+"id": "B063",
+"type": "voicemail",
+"lv": "A2",
+"lines": [
+[
+"N",
+"Coucou, c'est Lucie. Je suis devant le cinéma mais il n'y a plus de places pour le film de vingt heures. On prend des billets pour vingt-deux heures ou on va prendre un verre à la place ? Rappelle-moi vite !"
+]
+],
+"q": "Quel est le problème ?",
+"o": [
+"La séance de 20 h est complète.",
+"Lucie est en retard au cinéma.",
+"Le cinéma ferme plus tôt ce soir.",
+"Le film de 22 h est annulé."
+],
+"a": 0,
+"e": "No seats left for the 8 p.m. showing."
+},
+{
+"id": "B064",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Bonjour, ici le cabinet de la docteure Nguyen. Vos résultats de prise de sang sont arrivés. Ils sont normaux, donc pas besoin de nouveau rendez-vous. On vous les envoie par la poste pour votre dossier."
+]
+],
+"q": "Que dit le cabinet ?",
+"o": [
+"Les résultats sont perdus.",
+"Les résultats sont normaux.",
+"Il faut prendre un nouveau rendez-vous.",
+"Il faut refaire la prise de sang."
+],
+"a": 1,
+"e": "Normal results, no new appointment, a copy by mail."
+},
+{
+"id": "B065",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Salut, c'est Jérôme, ton coloc. J'ai oublié mes clés à l'appartement. Tu peux me les apporter au café en bas de mon bureau à l'heure du lunch ? Sinon je vais devoir attendre que tu rentres ce soir."
+]
+],
+"q": "Que demande Jérôme ?",
+"o": [
+"Qu'on change la serrure.",
+"Qu'on vienne déjeuner avec lui.",
+"Qu'on lui apporte ses clés.",
+"Qu'on rentre plus tôt ce soir."
+],
+"a": 2,
+"e": "He forgot his keys and asks for them at the café at lunchtime."
+},
+{
+"id": "B066",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Bonjour, ici Caroline du centre communautaire. Vous êtes inscrit au cours de cuisine du mardi. Le cours est déplacé au jeudi pour le reste de la session, à la même heure. Si ce n'est pas possible pour vous, on peut vous rembourser."
+]
+],
+"q": "Quel changement annonce Caroline ?",
+"o": [
+"Le jour du cours change.",
+"Le cours est annulé.",
+"L'heure du cours change.",
+"Le prix du cours augmente."
+],
+"a": 0,
+"e": "Tuesday becomes Thursday, same time; a refund is offered if that doesn't work."
+},
+{
+"id": "B067",
+"type": "voicemail",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Bonjour monsieur Lefebvre, Stéphane Côté de la compagnie d'assurances. Suite à votre réclamation pour le dégât d'eau, un expert passera chez vous mercredi pour évaluer les dommages. D'ici là, conservez vos factures et ne jetez rien d'endommagé."
+]
+],
+"q": "Que doit faire monsieur Lefebvre d'ici mercredi ?",
+"o": [
+"Envoyer des photos des dégâts par courriel.",
+"Garder les objets abîmés et les factures.",
+"Réparer lui-même les dommages causés par l'eau.",
+"Jeter les objets endommagés et racheter."
+],
+"a": 1,
+"e": "\"Ne jetez rien d'endommagé\" and keep receipts until the expert visits."
+},
+{
+"id": "B068",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Bonjour, c'est Amélie, votre voisine du 4. Un colis à votre nom a été livré chez moi par erreur ce matin. Je suis là toute la soirée, passez quand vous voulez."
+]
+],
+"q": "Pourquoi la voisine appelle-t-elle ?",
+"o": [
+"Elle a un colis pour la personne.",
+"Elle part en voyage.",
+"Elle veut emprunter quelque chose.",
+"Elle se plaint du bruit."
+],
+"a": 0,
+"e": "A parcel was delivered to her by mistake."
+},
+{
+"id": "B069",
+"type": "voicemail",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Bonjour, ici l'école de conduite Prudence. Votre examen pratique a été confirmé pour le quinze avril, à huit heures trente. Présentez-vous quinze minutes en avance avec votre permis d'apprenti et une pièce d'identité."
+]
+],
+"q": "Que doit apporter la personne ?",
+"o": [
+"Son permis d'apprenti et une pièce d'identité.",
+"Un certificat médical et une photo récente.",
+"Sa propre voiture et sa preuve d'assurance.",
+"Le paiement de l'examen et son permis."
+],
+"a": 0,
+"e": "Learner's permit and ID, and arrive 15 minutes early."
+},
+{
+"id": "B070",
+"type": "voicemail",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Bonjour, c'est Mathieu, le gérant. Je sais que tu étais en congé aujourd'hui, désolé de te déranger. Notre fournisseur ne peut pas livrer jeudi comme prévu. Est-ce que tu pourrais modifier l'horaire de l'équipe pour qu'on reçoive la livraison vendredi matin ? Rappelle-moi quand tu peux."
+]
+],
+"q": "Que demande Mathieu ?",
+"o": [
+"D'annuler la commande auprès du fournisseur jeudi.",
+"D'appeler le fournisseur pour avancer la livraison.",
+"De venir travailler aujourd'hui malgré son congé.",
+"D'adapter l'horaire de l'équipe à une nouvelle livraison."
+],
+"a": 3,
+"e": "Delivery moves to Friday; he asks to rearrange the team schedule."
+},
+{
+"id": "B099",
+"type": "interview",
+"lv": "B2",
+"lines": [
+[
+"A",
+"Vous avez fondé une coopérative d'habitation à Sherbrooke il y a cinq ans. Qu'est-ce qui vous a motivée ?"
+],
+[
+"B",
+"Au départ, c'était une question d'argent : les loyers devenaient impossibles pour les familles. Mais très vite, on a découvert autre chose : la solidarité. On s'entraide pour garder les enfants, on partage les outils."
+],
+[
+"A",
+"Et quelles sont les difficultés ?"
+],
+[
+"B",
+"Honnêtement, ce n'est pas l'argent. C'est le temps. Chaque membre doit participer aux réunions et à l'entretien, et tout le monde n'est pas prêt à donner quelques heures par mois."
+]
+],
+"q": "Pourquoi a-t-elle créé la coopérative au départ ?",
+"o": [
+"Pour partager des outils.",
+"Pour rencontrer ses voisins.",
+"Pour faire garder ses enfants.",
+"Pour des raisons financières."
+],
+"a": 3,
+"e": "\"Au départ, c'était une question d'argent\"; solidarity came later."
+},
+{
+"id": "B100",
+"type": "interview",
+"lv": "B2",
+"lines": [
+[
+"A",
+"Vous êtes boulanger depuis trente ans. Le métier a beaucoup changé ?"
+],
+[
+"B",
+"Énormément. Avant, les clients voulaient du pain blanc, point. Aujourd'hui, ils demandent des farines anciennes, du levain, des pains sans gluten."
+],
+[
+"A",
+"C'est une bonne nouvelle pour vous ?"
+],
+[
+"B",
+"Oui et non. C'est stimulant, j'apprends sans arrêt. Mais ça demande plus de temps et plus d'équipement, et je ne peux pas augmenter mes prix autant que mes coûts."
+]
+],
+"q": "Qu'est-ce qui a changé chez les clients ?",
+"o": [
+"Ils demandent des pains plus variés.",
+"Ils achètent moins de pain.",
+"Ils commandent en ligne.",
+"Ils achètent surtout du pain blanc."
+],
+"a": 0,
+"e": "White bread was the past; now ancient flours, sourdough, gluten-free."
+},
+{
+"id": "B101",
+"type": "interview",
+"lv": "B2",
+"lines": [
+[
+"A",
+"Votre organisme aide les nouveaux arrivants à trouver un emploi. Quel est le principal obstacle ?"
+],
+[
+"B",
+"Beaucoup pensent que c'est la langue. En réalité, le plus difficile, c'est la reconnaissance des diplômes et de l'expérience. Un ingénieur formé à l'étranger doit souvent recommencer certaines étapes."
+],
+[
+"A",
+"Que conseillez-vous ?"
+],
+[
+"B",
+"De commencer les démarches de reconnaissance avant même d'arriver, et de se constituer un réseau dès la première semaine, par exemple dans une association professionnelle."
+]
+],
+"q": "Selon l'invitée, quel est le principal obstacle ?",
+"o": [
+"Le coût de la vie dans les grandes villes.",
+"La reconnaissance des diplômes et de l'expérience.",
+"La maîtrise du français ou de l'anglais.",
+"Le manque d'offres d'emploi dans leur domaine."
+],
+"a": 1,
+"e": "\"Beaucoup pensent que c'est la langue. En réalité…\": credentials recognition."
+},
+{
+"id": "B102",
+"type": "interview",
+"lv": "B2",
+"lines": [
+[
+"A",
+"Votre bibliothèque prête maintenant des outils et des instruments de musique. D'où vient l'idée ?"
+],
+[
+"B",
+"D'un sondage auprès des citoyens. On s'attendait à ce qu'ils demandent plus de livres numériques, mais beaucoup voulaient emprunter une perceuse ou une guitare pour quelques jours."
+],
+[
+"A",
+"Et ça fonctionne ?"
+],
+[
+"B",
+"Au-delà de nos espérances. Les guitares sont réservées des semaines à l'avance. Par contre, on a dû acheter des étuis plus solides : certains instruments revenaient abîmés."
+]
+],
+"q": "D'où vient l'idée de prêter des outils et des instruments ?",
+"o": [
+"D'une autre bibliothèque.",
+"D'un don d'un magasin de musique.",
+"D'une demande des employés.",
+"D'un sondage auprès des citoyens."
+],
+"a": 3,
+"e": "From a survey; people did not ask for more e-books, contrary to expectations."
+},
+{
+"id": "B103",
+"type": "interview",
+"lv": "C1",
+"lines": [
+[
+"A",
+"Vous étudiez le sommeil des adolescents. Pourquoi se couchent-ils si tard ?"
+],
+[
+"B",
+"Ce n'est pas seulement à cause des écrans, contrairement à ce qu'on croit. À la puberté, l'horloge biologique se décale naturellement : ils ont réellement sommeil plus tard."
+],
+[
+"A",
+"Faudrait-il commencer l'école plus tard ?"
+],
+[
+"B",
+"Les données vont dans ce sens. Là où on a retardé le début des cours d'une heure, on observe moins de retards, moins d'absences et de meilleurs résultats. Mais cela pose des défis pour le transport scolaire et les parents qui travaillent."
+]
+],
+"q": "Selon la chercheuse, pourquoi les adolescents se couchent-ils tard ?",
+"o": [
+"Ils passent trop de temps sur les écrans.",
+"Ils boivent trop de caféine.",
+"Leur horloge biologique se décale.",
+"Ils ont trop de devoirs."
+],
+"a": 2,
+"e": "\"Ce n'est pas seulement à cause des écrans\": puberty shifts the body clock."
+},
+{
+"id": "B104",
+"type": "interview",
+"lv": "B2",
+"lines": [
+[
+"A",
+"Vous avez quitté Toronto pour vous installer dans un petit village de Gaspésie. Pas trop difficile ?"
+],
+[
+"B",
+"Le premier hiver, oui. Tout ferme tôt, et je ne connaissais personne. Mais au printemps, les voisins sont venus m'aider à préparer mon jardin, et tout a changé."
+],
+[
+"A",
+"Qu'est-ce qui vous manque de la grande ville ?"
+],
+[
+"B",
+"Je pensais que ce seraient les restaurants. Finalement, c'est surtout l'accès rapide aux soins de santé : le premier hôpital est à une heure de route."
+]
+],
+"q": "Qu'est-ce qui a changé son expérience ?",
+"o": [
+"Un nouvel emploi.",
+"L'arrivée de sa famille.",
+"La réouverture des commerces.",
+"L'aide de ses voisins au printemps."
+],
+"a": 3,
+"e": "The neighbours came to help with the garden in spring."
+},
+{
+"id": "B105",
+"type": "interview",
+"lv": "B2",
+"lines": [
+[
+"A",
+"Votre entreprise a adopté la semaine de quatre jours. Les clients se sont-ils plaints ?"
+],
+[
+"B",
+"C'était notre grande crainte. On a donc organisé les équipes pour que le bureau reste ouvert cinq jours. Chaque employé travaille quatre jours, mais pas les mêmes."
+],
+[
+"A",
+"Et la productivité ?"
+],
+[
+"B",
+"Elle est restée stable, ce qui était notre objectif. Le vrai changement, c'est le recrutement : on reçoit trois fois plus de candidatures qu'avant."
+]
+],
+"q": "Comment l'entreprise a-t-elle évité les plaintes des clients ?",
+"o": [
+"Le bureau reste ouvert cinq jours.",
+"Les employés travaillent plus longtemps chaque jour.",
+"Elle a embauché du personnel temporaire.",
+"Elle a fermé le vendredi."
+],
+"a": 0,
+"e": "Staggered teams keep the office open five days."
+},
+{
+"id": "B106",
+"type": "interview",
+"lv": "B2",
+"lines": [
+[
+"A",
+"Vous organisez des cafés-rencontres pour les personnes âgées isolées. Comment les trouvez-vous ?"
+],
+[
+"B",
+"C'est justement le plus difficile : les personnes isolées ne lisent pas nos affiches. Ce sont les pharmaciens et les facteurs qui nous les signalent, parce qu'ils les voient régulièrement."
+],
+[
+"A",
+"Que se passe-t-il pendant ces rencontres ?"
+],
+[
+"B",
+"Rien de spectaculaire : un café, des jeux de cartes, parfois une conférence. Mais pour certains, c'est la seule conversation de la semaine."
+]
+],
+"q": "Comment l'organisme trouve-t-il les personnes isolées ?",
+"o": [
+"Grâce aux réseaux sociaux et à internet.",
+"Grâce aux pharmaciens et aux facteurs.",
+"Grâce aux familles des personnes âgées.",
+"Grâce aux affiches dans le quartier."
+],
+"a": 1,
+"e": "Isolated people don't read posters; pharmacists and mail carriers refer them."
+},
+{
+"id": "B107",
+"type": "report",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Dans le quartier Saint-Roch, à Québec, un ancien entrepôt est devenu un marché public couvert. Chaque samedi, une trentaine de producteurs de la région y vendent fruits, fromages et pains. La ville espérait attirer des touristes ; ce sont surtout les familles du quartier qui fréquentent le marché, au grand plaisir des commerçants voisins, dont l'achalandage a augmenté de vingt pour cent. Prochaine étape : ouvrir aussi le mercredi soir dès le mois de juin."
+]
+],
+"q": "Qui fréquente surtout le marché ?",
+"o": [
+"Les touristes.",
+"Les familles du quartier.",
+"Les restaurateurs.",
+"Les producteurs."
+],
+"a": 1,
+"e": "The city hoped for tourists, but local families are the main visitors."
+},
+{
+"id": "B108",
+"type": "report",
+"lv": "B2",
+"lines": [
+[
+"N",
+"À Moncton, une école secondaire a remplacé ses examens de fin d'année par des projets réalisés en équipe. Les élèves de quatrième secondaire ont par exemple conçu un plan pour réduire le gaspillage à la cafétéria. Selon la direction, les résultats sont encourageants : moins d'absentéisme et plus de motivation. Certains parents restent toutefois sceptiques et craignent que leurs enfants ne soient pas prêts pour les examens universitaires."
+]
+],
+"q": "Qu'a changé l'école ?",
+"o": [
+"Elle a fermé sa cafétéria pour réduire le gaspillage.",
+"Elle a remplacé des examens par des projets d'équipe.",
+"Elle a ajouté des examens en fin de chaque trimestre.",
+"Elle a raccourci l'année scolaire de quelques semaines."
+],
+"a": 1,
+"e": "Year-end exams replaced by team projects."
+},
+{
+"id": "B109",
+"type": "report",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Les incendies de forêt de l'été dernier ont eu une conséquence inattendue dans le nord de l'Ontario : une pénurie de guides de pêche. Plusieurs pourvoiries, fermées pendant des semaines, ont perdu leurs employés au profit des chantiers de construction, mieux payés. Cette année, les propriétaires offrent des primes et le logement gratuit pour les faire revenir, avec un succès mitigé."
+]
+],
+"q": "Pourquoi les pourvoiries manquent-elles de guides ?",
+"o": [
+"Il n'y a plus de poissons.",
+"Les guides ont été blessés dans les incendies.",
+"Les pourvoiries ont été détruites.",
+"Les guides sont partis travailler sur des chantiers."
+],
+"a": 3,
+"e": "Closed during the fires, they lost staff to better-paid construction work."
+},
+{
+"id": "B110",
+"type": "report",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Depuis six mois, la ville de Laval teste des autobus sur demande dans deux quartiers peu desservis. Les usagers réservent leur trajet par téléphone ou par application, et un minibus vient les chercher près de chez eux. Le service plaît surtout aux personnes âgées, qui préfèrent d'ailleurs le téléphone à l'application. Son coût par passager reste toutefois élevé, et la ville décidera à l'automne s'il sera maintenu."
+]
+],
+"q": "Qui apprécie particulièrement ce service ?",
+"o": [
+"Les étudiants.",
+"Les personnes âgées.",
+"Les travailleurs de nuit.",
+"Les touristes."
+],
+"a": 1,
+"e": "Older people, who prefer to book by phone."
+},
+{
+"id": "B111",
+"type": "report",
+"lv": "C1",
+"lines": [
+[
+"N",
+"Les hôpitaux de la région d'Ottawa expérimentent une nouvelle approche pour désengorger les urgences : des infirmières praticiennes accueillent désormais les patients dont l'état est moins grave et peuvent prescrire certains traitements. Selon un premier bilan, l'attente moyenne aurait diminué de près d'une heure. Les médecins accueillent favorablement l'initiative, tout en réclamant davantage de lits pour les cas les plus lourds, qui restent, eux, sans solution."
+]
+],
+"q": "Quel est le résultat de cette nouvelle approche ?",
+"o": [
+"La fermeture de certaines urgences.",
+"Une hausse du nombre de médecins.",
+"Une augmentation du nombre de lits.",
+"Une baisse du temps d'attente."
+],
+"a": 3,
+"e": "Average wait down by almost an hour."
+},
+{
+"id": "B112",
+"type": "varied",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Météo pour la région de Gatineau : ce matin, du soleil et un froid sec, avec un minimum de moins dix-huit. Les nuages arriveront en après-midi, suivis de neige en soirée. On prévoit de dix à quinze centimètres d'ici demain matin. Prudence sur les routes à l'heure de pointe."
+]
+],
+"q": "Quel temps fera-t-il ce soir ?",
+"o": [
+"Il fera doux.",
+"Il fera soleil.",
+"Il va neiger.",
+"Il va pleuvoir."
+],
+"a": 2,
+"e": "Sun this morning, clouds in the afternoon, snow this evening."
+},
+{
+"id": "B113",
+"type": "varied",
+"lv": "B1",
+"lines": [
+[
+"A",
+"Bon, pour la fête de fin d'année, j'ai pensé à un souper au restaurant."
+],
+[
+"B",
+"Les dernières fois, la moitié de l'équipe ne venait pas, c'était trop tard. Pourquoi pas un dîner le vendredi midi, ici au bureau, avec un traiteur ?"
+],
+[
+"A",
+"Pas bête. Je fais un sondage pour voir."
+]
+],
+"q": "Que propose la deuxième personne ?",
+"o": [
+"Un dîner au bureau le vendredi midi.",
+"Une soirée chez un collègue samedi.",
+"Un souper dans un restaurant du quartier.",
+"Annuler la fête de fin d'année."
+],
+"a": 0,
+"e": "The evening restaurant dinner is the problem; she proposes a Friday lunch with a caterer."
+},
+{
+"id": "B114",
+"type": "varied",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Publicité. Vous rêvez d'apprendre la poterie, mais vous manquez de temps ? L'atelier Terre et Feu propose des cours intensifs de fin de semaine pour débutants. Tout le matériel est fourni, et vos créations sont cuites et prêtes à récupérer la semaine suivante. Places limitées à huit participants."
+]
+],
+"q": "À qui s'adresse cette publicité ?",
+"o": [
+"À des enfants.",
+"À des potiers professionnels.",
+"À des débutants qui ont peu de temps.",
+"À des personnes qui veulent vendre leurs créations."
+],
+"a": 2,
+"e": "Weekend intensive courses for beginners short on time."
+},
+{
+"id": "B115",
+"type": "varied",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Info-circulation. Accident sur l'autoroute 40 en direction est, à la hauteur du boulevard Saint-Jean. Deux voies sur trois sont bloquées et le ralentissement s'étend sur six kilomètres. Les automobilistes sont invités à emprunter l'autoroute 20. La situation devrait se rétablir d'ici une heure."
+]
+],
+"q": "Que conseille-t-on aux automobilistes ?",
+"o": [
+"Attendre une heure avant de partir.",
+"Prendre les transports en commun.",
+"Prendre une autre autoroute.",
+"Rouler sur la voie de droite."
+],
+"a": 2,
+"e": "\"Emprunter l'autoroute 20\": take an alternative highway."
+},
+{
+"id": "B116",
+"type": "varied",
+"lv": "B2",
+"lines": [
+[
+"A",
+"Je pensais acheter une voiture neuve, mais avec les prix actuels…"
+],
+[
+"B",
+"Tu as pensé à l'autopartage ? Tu paies seulement quand tu l'utilises, et l'assurance est comprise."
+],
+[
+"A",
+"C'est vrai que je ne m'en sers que la fin de semaine. Je vais regarder ça."
+]
+],
+"q": "Pourquoi l'autopartage pourrait-il convenir à la première personne ?",
+"o": [
+"Elle n'a pas de permis.",
+"Elle utilise peu la voiture.",
+"Elle déménage bientôt.",
+"Elle a déjà une assurance."
+],
+"a": 1,
+"e": "She only drives on weekends, so paying per use makes sense."
+},
+{
+"id": "B117",
+"type": "varied",
+"lv": "C1",
+"lines": [
+[
+"N",
+"Extrait de balado. On croit souvent que la motivation précède l'action : on attendrait d'être motivé pour commencer à courir ou à étudier. Les psychologues observent plutôt l'inverse. C'est en commençant, même mal, même cinq minutes, que l'envie apparaît. Autrement dit, n'attendez pas d'avoir envie : commencez petit, et l'envie suivra."
+]
+],
+"q": "Quelle est l'idée principale de cet extrait ?",
+"o": [
+"La motivation ne sert à rien.",
+"L'action fait naître la motivation.",
+"Il faut s'entraîner au moins une heure.",
+"Il faut être motivé avant de commencer."
+],
+"a": 1,
+"e": "\"Plutôt l'inverse… commencez petit, et l'envie suivra\"."
+},
+{
+"id": "B118",
+"type": "varied",
+"lv": "B1",
+"lines": [
+[
+"N",
+"Message de la Société de transport. À compter du premier décembre, la carte mensuelle pour les étudiants de moins de vingt-cinq ans passera de cinquante-cinq à quarante-cinq dollars. Les autres tarifs restent inchangés."
+]
+],
+"q": "Qu'est-ce qui change le premier décembre ?",
+"o": [
+"Tous les tarifs augmentent.",
+"Les étudiants voyagent gratuitement.",
+"La carte étudiante devient plus chère.",
+"La carte étudiante devient moins chère."
+],
+"a": 3,
+"e": "From 55 to 45 dollars: cheaper, only for students under 25."
+},
+{
+"id": "B119",
+"type": "varied",
+"lv": "B2",
+"lines": [
+[
+"A",
+"Tu as vu ? Le gym du coin offre l'abonnement gratuit le premier mois."
+],
+[
+"B",
+"Oui, mais lis bien les conditions : tu dois t'engager pour un an, et l'annulation coûte cent dollars."
+],
+[
+"A",
+"Ah… Alors ce n'est pas vraiment gratuit."
+]
+],
+"q": "Quel est le piège de cette offre ?",
+"o": [
+"Le premier mois est payant.",
+"Il faut payer pour les cours.",
+"Le gym ferme bientôt.",
+"Il faut s'engager pour un an."
+],
+"a": 3,
+"e": "The free month requires a one-year commitment and a $100 cancellation fee."
+},
+{
+"id": "B120",
+"type": "varied",
+"lv": "C1",
+"lines": [
+[
+"N",
+"Rappel important de l'Agence du revenu : la date limite pour produire votre déclaration est le trente avril. Les travailleurs autonomes ont jusqu'au quinze juin pour la produire, mais tout solde dû doit être payé au plus tard le trente avril pour éviter des intérêts."
+]
+],
+"q": "Que doivent faire les travailleurs autonomes avant le 30 avril ?",
+"o": [
+"Produire leur déclaration.",
+"Rien, ils ont jusqu'au 15 juin pour tout.",
+"Demander un remboursement.",
+"Payer le solde dû."
+],
+"a": 3,
+"e": "They file by June 15, but any balance owing must be paid by April 30."
+},
+{
+"id": "B121",
+"type": "varied",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Votre centre aquatique vous informe : à partir de lundi, l'inscription aux cours de natation se fera uniquement en ligne. Pour les personnes sans accès à internet, un ordinateur sera disponible à l'accueil, avec l'aide d'un employé, les mardis et jeudis de dix heures à midi."
+]
+],
+"q": "Que prévoit le centre pour les personnes sans internet ?",
+"o": [
+"Une inscription par la poste, avec un formulaire papier.",
+"Une inscription par téléphone, du lundi au vendredi.",
+"Une inscription sur place, à l'accueil, tous les jours.",
+"Un ordinateur et de l'aide à l'accueil certains jours."
+],
+"a": 3,
+"e": "A computer with staff help on Tuesdays and Thursdays, 10 to noon."
+},
+{
+"id": "B079",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"On parle beaucoup des voitures électriques comme de la solution miracle contre la pollution. Pourtant, une voiture électrique reste une voiture : elle occupe autant d'espace dans nos rues, elle use les routes et elle nécessite des batteries dont la fabrication pollue. Je ne dis pas qu'il faut y renoncer, mais la vraie révolution, ce serait d'avoir moins de voitures, et non pas des voitures différentes."
+]
+],
+"q": "Quelle est l'opinion du chroniqueur ?",
+"o": [
+"Il faut interdire les voitures électriques.",
+"Il faudrait surtout réduire le nombre de voitures.",
+"Les voitures électriques ne polluent pas.",
+"Les batteries sont le seul vrai problème."
+],
+"a": 1,
+"e": "\"Pourtant\" introduces his reservation; \"je ne dis pas qu'il faut y renoncer\" rules out a ban. His point: fewer cars, not different cars."
+},
+{
+"id": "B080",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Cette semaine, je vous parle de la sieste au travail. Au Japon, certaines entreprises l'encouragent depuis longtemps. Ici, on la voit encore comme un signe de paresse. Pourtant, les études sont claires : vingt minutes de repos en début d'après-midi améliorent la concentration et réduisent les erreurs. Peut-être qu'il est temps d'installer quelques fauteuils confortables dans nos bureaux."
+]
+],
+"q": "Que pense la chroniqueuse de la sieste au travail ?",
+"o": [
+"Elle est utile et devrait être acceptée.",
+"Elle ne convient qu'au Japon.",
+"Elle est un signe de paresse.",
+"Elle devrait durer au moins une heure."
+],
+"a": 0,
+"e": "\"Signe de paresse\" is the local view she contradicts with \"pourtant\". Twenty minutes, not an hour."
+},
+{
+"id": "B081",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Les librairies indépendantes ont de la résilience. On leur prédisait la disparition face aux géants du commerce en ligne, et pourtant, plusieurs ouvrent leurs portes chaque année au Québec. Leur secret ? Le conseil. Un algorithme vous propose des livres semblables à ceux que vous avez déjà lus ; un libraire, lui, vous fait découvrir ce que vous n'auriez jamais cherché."
+]
+],
+"q": "Selon la chronique, pourquoi les librairies indépendantes survivent-elles ?",
+"o": [
+"Grâce à leurs prix plus bas.",
+"Parce que les algorithmes leur recommandent des clients.",
+"Grâce aux conseils personnalisés des libraires.",
+"Parce qu'elles vendent aussi en ligne."
+],
+"a": 2,
+"e": "\"Leur secret ? Le conseil\": the bookseller makes you discover unexpected books."
+},
+{
+"id": "B082",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Chaque hiver, c'est le même débat : faut-il déneiger les trottoirs avant les rues ? À Montréal, la priorité va traditionnellement aux voitures. Mais plusieurs villes scandinaves ont fait le choix inverse et ont constaté une baisse importante des chutes chez les piétons, et donc des visites aux urgences. Une décision qui, au fond, ferait économiser de l'argent à tout le monde."
+]
+],
+"q": "Quel est le message principal du chroniqueur ?",
+"o": [
+"Déneiger d'abord les trottoirs serait avantageux.",
+"Les voitures doivent rester prioritaires.",
+"Les villes scandinaves ont moins de neige.",
+"Les urgences de Montréal sont débordées l'hiver."
+],
+"a": 0,
+"e": "Clearing sidewalks first reduces falls and saves money; \"traditionnellement aux voitures\" is the current practice he questions."
+},
+{
+"id": "B083",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"On recommande souvent aux nouveaux arrivants de faire du bénévolat pour trouver un emploi. Le conseil est bon, mais incomplet. Le bénévolat ouvre des portes uniquement s'il est lié à votre domaine. Distribuer des repas, c'est généreux ; mais si vous êtes comptable, aider une association à préparer son budget vous fera rencontrer les bonnes personnes."
+]
+],
+"q": "Que conseille la chroniqueuse ?",
+"o": [
+"Distribuer des repas pour rencontrer des employeurs.",
+"Faire n'importe quel bénévolat pour pratiquer le français.",
+"Éviter le bénévolat pour se concentrer sur l'emploi.",
+"Choisir un bénévolat lié à son métier."
+],
+"a": 3,
+"e": "\"Bon, mais incomplet\": volunteering helps only if linked to your field."
+},
+{
+"id": "B084",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"J'ai essayé pendant un mois de ne plus utiliser mon téléphone le soir après vingt heures. Les premiers jours, j'avais l'impression de rater quelque chose d'important. Puis j'ai recommencé à lire, à appeler mes amis plutôt que de leur écrire, et surtout, à mieux dormir. Je ne prétends pas que tout le monde devrait le faire, mais l'expérience vaut la peine d'être tentée."
+]
+],
+"q": "Quel bilan le chroniqueur fait-il de son expérience ?",
+"o": [
+"Positif : il recommande d'essayer.",
+"Il a arrêté au bout de quelques jours.",
+"Négatif : il a raté des informations importantes.",
+"Il oblige tout le monde à le faire."
+],
+"a": 0,
+"e": "The \"missing something\" feeling was only at first; he sleeps better and says it's worth trying, without imposing it."
+},
+{
+"id": "B085",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Les vêtements à bas prix nous coûtent cher. Un t-shirt vendu cinq dollars a un prix caché : des conditions de travail difficiles à l'autre bout du monde et des tonnes de déchets textiles. La solution n'est pas forcément d'acheter des vêtements de luxe, mais d'acheter moins, de choisir la qualité et de réparer plutôt que de jeter."
+]
+],
+"q": "Que propose la chroniqueuse ?",
+"o": [
+"Arrêter complètement d'acheter des vêtements neufs.",
+"Acheter uniquement des vêtements de luxe, plus solides.",
+"Acheter des t-shirts à cinq dollars pour économiser.",
+"Acheter moins de vêtements et les garder plus longtemps."
+],
+"a": 3,
+"e": "\"Pas forcément… de luxe\": the answer is buying less, choosing quality, repairing."
+},
+{
+"id": "B086",
+"type": "chronicle",
+"lv": "C1",
+"lines": [
+[
+"N",
+"On a longtemps cru que le bilinguisme retardait l'apprentissage du langage chez les enfants. Les recherches récentes montrent plutôt l'inverse : les enfants bilingues développent une meilleure capacité à passer d'une tâche à l'autre. Certes, leur vocabulaire dans chaque langue peut être un peu plus restreint au départ, mais l'écart se comble généralement avant l'âge scolaire."
+]
+],
+"q": "Selon la chronique, que montrent les recherches récentes ?",
+"o": [
+"Le bilinguisme présente des avantages pour les enfants.",
+"Il faut attendre l'école pour apprendre une deuxième langue.",
+"Le bilinguisme retarde l'apprentissage du langage.",
+"Les enfants bilingues ont un vocabulaire plus large dès le départ."
+],
+"a": 0,
+"e": "The old belief is contradicted (\"plutôt l'inverse\"); the vocabulary gap is small and temporary."
+},
+{
+"id": "B087",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Les jardins communautaires ont la cote. Les listes d'attente s'allongent dans presque tous les quartiers. Bien sûr, on y cultive des tomates et des concombres. Mais si vous demandez aux jardiniers ce qu'ils apprécient le plus, ils vous parleront rarement de légumes : ils vous parleront de leurs voisins, des conversations et des repas partagés."
+]
+],
+"q": "Selon la chroniqueuse, qu'est-ce que les jardiniers apprécient le plus ?",
+"o": [
+"La tranquillité.",
+"Les économies réalisées.",
+"Les légumes qu'ils récoltent.",
+"Les liens avec les autres."
+],
+"a": 3,
+"e": "\"Rarement de légumes\": what they value is neighbours and shared moments."
+},
+{
+"id": "B088",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Les employeurs se plaignent de la pénurie de main-d'œuvre. Mais combien d'entre eux offrent un horaire flexible, de la formation ou un salaire à la hauteur ? Avant de parler de pénurie, il faudrait peut-être se demander si les emplois proposés sont vraiment attirants."
+]
+],
+"q": "Quel est le ton du chroniqueur envers les employeurs ?",
+"o": [
+"Admiratif.",
+"Indifférent.",
+"Critique.",
+"Enthousiaste."
+],
+"a": 2,
+"e": "Rhetorical questions suggest employers share the blame: a critical tone."
+},
+{
+"id": "B089",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Saviez-vous que la plupart des aliments jetés à la maison le sont parce qu'on a mal compris la date sur l'emballage ? « Meilleur avant » ne veut pas dire « dangereux après ». Un yogourt peut très bien se manger quelques jours après cette date. Avant de jeter, regardez, sentez, goûtez : votre portefeuille et la planète vous remercieront."
+]
+],
+"q": "Que veut faire comprendre la chroniqueuse ?",
+"o": [
+"Les emballages devraient indiquer beaucoup moins d'informations.",
+"Un aliment n'est pas forcément mauvais après la date « meilleur avant ».",
+"Les yogourts deviennent dangereux quelques jours après la date.",
+"Il faut jeter les aliments dès que la date est dépassée."
+],
+"a": 1,
+"e": "\"Meilleur avant ne veut pas dire dangereux après\"."
+},
+{
+"id": "B090",
+"type": "chronicle",
+"lv": "C1",
+"lines": [
+[
+"N",
+"Il est de bon ton de se moquer des réunions inutiles. Je voudrais pourtant défendre la réunion bien préparée : un ordre du jour clair, une durée limitée, des décisions notées à la fin. Le problème, ce n'est pas la réunion en soi, c'est l'absence de méthode. Supprimez les réunions, et vous verrez les courriels se multiplier."
+]
+],
+"q": "Quelle est la position de la chroniqueuse ?",
+"o": [
+"Il faut supprimer toutes les réunions.",
+"Les réunions sont utiles si elles sont bien organisées.",
+"Les réunions devraient être plus longues.",
+"Les courriels sont plus efficaces que les réunions."
+],
+"a": 1,
+"e": "She defends well-prepared meetings; the problem is the lack of method, not meetings themselves."
+},
+{
+"id": "B091",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"À chaque rentrée, les parents dépensent des centaines de dollars en fournitures scolaires. Une partie de cet argent pourrait être économisée si les écoles réutilisaient le matériel d'une année à l'autre et si les listes étaient moins précises sur les marques. Après tout, un crayon reste un crayon."
+]
+],
+"q": "Que critique le chroniqueur ?",
+"o": [
+"La date de la rentrée, jugée trop tôt.",
+"Le coût élevé des fournitures scolaires.",
+"Le manque de devoirs donnés aux élèves.",
+"La mauvaise qualité des crayons vendus."
+],
+"a": 1,
+"e": "He criticises the high cost and brand-specific lists."
+},
+{
+"id": "B092",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"On présente souvent le vélo d'hiver comme une activité réservée aux sportifs extrêmes. Rien n'est plus faux. Avec de bons pneus, des vêtements adaptés et des pistes déneigées, n'importe qui peut se rendre au travail à vélo en janvier. Le vrai obstacle, ce n'est pas le froid : c'est le manque de pistes entretenues."
+]
+],
+"q": "Selon le chroniqueur, quel est le principal obstacle au vélo d'hiver ?",
+"o": [
+"Le prix élevé des pneus d'hiver pour vélo.",
+"Le froid intense des mois de janvier.",
+"Le manque de cyclistes vraiment sportifs.",
+"Le manque de pistes cyclables entretenues."
+],
+"a": 3,
+"e": "\"Ce n'est pas le froid : c'est le manque de pistes entretenues\"."
+},
+{
+"id": "B093",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Les applications de rencontre promettent de trouver l'amour en quelques clics. Pourtant, de plus en plus de célibataires reviennent aux activités de groupe : cours de danse, clubs de course, soirées de jeux. Ils y trouvent ce que les écrans offrent mal : voir comment l'autre se comporte, rit et écoute."
+]
+],
+"q": "Quelle tendance décrit la chroniqueuse ?",
+"o": [
+"Les applications de rencontre deviennent plus populaires.",
+"Les jeunes ne cherchent plus l'amour.",
+"Des célibataires préfèrent rencontrer des gens lors d'activités.",
+"Les cours de danse sont de plus en plus chers."
+],
+"a": 2,
+"e": "\"Pourtant\" introduces the trend: back to group activities."
+},
+{
+"id": "B094",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Faut-il encore apprendre l'écriture cursive à l'école ? Certains pensent que c'est une perte de temps à l'ère du clavier. Je ne suis pas de cet avis. Écrire à la main aide à mémoriser, oblige à organiser sa pensée, et permet de lire les lettres de nos grands-parents. Ce serait dommage de laisser disparaître ce savoir."
+]
+],
+"q": "Quelle est l'opinion de la chroniqueuse sur l'écriture cursive ?",
+"o": [
+"Elle veut la remplacer par le clavier.",
+"Elle ne donne pas son avis.",
+"Elle pense que c'est une perte de temps.",
+"Elle veut qu'on continue de l'enseigner."
+],
+"a": 3,
+"e": "\"Perte de temps\" is the view she rejects (\"je ne suis pas de cet avis\")."
+},
+{
+"id": "B095",
+"type": "chronicle",
+"lv": "C1",
+"lines": [
+[
+"N",
+"On s'émerveille devant les villes intelligentes, bardées de capteurs qui mesurent la circulation, la pollution et même nos déplacements. Mais avant d'applaudir, posons une question simple : à qui appartiennent ces données ? Une ville peut être intelligente sans être transparente, et c'est précisément ce qui devrait nous inquiéter."
+]
+],
+"q": "Qu'est-ce qui inquiète le chroniqueur ?",
+"o": [
+"Le manque de technologies modernes dans les villes.",
+"Le coût très élevé des capteurs pour les citoyens.",
+"La hausse de la pollution dans les grandes villes.",
+"L'utilisation et la propriété des données collectées."
+],
+"a": 3,
+"e": "The question \"à qui appartiennent ces données ?\" and transparency are his concern."
+},
+{
+"id": "B096",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Les petits restaurants de quartier souffrent. Les loyers commerciaux ont doublé en dix ans dans certaines rues. Quand un restaurant ferme, ce n'est pas seulement un endroit pour manger qui disparaît, c'est un lieu de rencontre. Les villes devraient peut-être encadrer ces loyers, comme elles le font déjà pour les logements."
+]
+],
+"q": "Que suggère la chroniqueuse ?",
+"o": [
+"Baisser le prix des repas.",
+"Fermer les rues commerçantes.",
+"Ouvrir plus de restaurants.",
+"Contrôler les loyers commerciaux."
+],
+"a": 3,
+"e": "Cities could regulate commercial rents as they do residential ones."
+},
+{
+"id": "B097",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Les montres et les applications qui comptent nos pas sont devenues très populaires. Elles motivent, c'est vrai. Mais à force de viser dix mille pas par jour, certains oublient d'écouter leur corps : ils marchent même blessés, juste pour voir le chiffre augmenter. Un outil doit rester un outil, pas devenir un patron."
+]
+],
+"q": "Quelle est l'idée principale de la chronique ?",
+"o": [
+"Les applications de santé ne motivent pas vraiment les gens.",
+"Les montres connectées sont beaucoup trop chères pour tous.",
+"Il ne faut pas devenir dépendant des applications de santé.",
+"Il faut marcher au moins dix mille pas chaque jour."
+],
+"a": 2,
+"e": "\"Elles motivent, c'est vrai. Mais…\": don't let the tool become a boss."
+},
+{
+"id": "B098",
+"type": "chronicle",
+"lv": "B2",
+"lines": [
+[
+"N",
+"Le covoiturage pour aller au travail reste marginal, malgré tous ses avantages. Pourquoi ? Parce qu'il demande de la coordination et un peu de confiance. Les employeurs pourraient aider : en réservant les meilleures places de stationnement aux covoitureurs, ou en organisant les équipes selon les quartiers."
+]
+],
+"q": "Selon le chroniqueur, que pourraient faire les employeurs ?",
+"o": [
+"Imposer le télétravail à tous les employés.",
+"Interdire le stationnement près du bureau.",
+"Encourager concrètement le covoiturage.",
+"Payer l'essence des employés qui conduisent."
+],
+"a": 2,
+"e": "Reserved parking for carpoolers, teams organised by neighbourhood."
+}
+]

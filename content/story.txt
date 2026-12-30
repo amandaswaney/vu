@@ -1,0 +1,301 @@
+@ep 1|Porte 9|Travel, relationships
+@intro Ta grand-tante Odette t'a laissé un immeuble à Montréal. Au troisième étage, derrière la porte 9, un téléphone vibre. La {locataire|tenant}, elle, n'est plus là. // Your great-aunt Odette left you a building in Montréal. On the third floor, behind door 9, a phone is buzzing. The tenant is gone.
+@post L|il y a 5 jours|suitcase_|2 418
+Je pars deux semaines au soleil ! // I'm off to the sun for two weeks!
+*A Mon {avion|plane} {décolle|takes off} vendredi à 7 h, direction Mexique. // My plane takes off Friday at 7 a.m., heading for Mexico.
+Pas de {réseau|signal}, pas de stress. Ne m'attendez pas. // No signal, no stress. Don't wait up for me.
+@c T: Tu détestes la plage. // You hate the beach.
+@c B: Bon voyage ma belle ! Mets de la crème solaire. // Have a good trip, dear! Wear sunscreen.
+@post L|13 octobre|mirror|3 102
+Trouvé ! Un {miroir|mirror} de 1920, dans la brocante d'Odette, au rez-de-chaussée. // Found it! A mirror from 1920, in Odette's antique shop on the ground floor.
+Il est lourd, il est un peu cassé, et je l'aime déjà. // It's heavy, it's a bit broken, and I already love it.
+Demain, je vous montre ce qu'il y avait derrière. // Tomorrow I'll show you what was behind it.
+@c G: Très belle pièce. Écrivez-moi en privé avant de la montrer. // A very fine piece. Write to me privately before showing it.
+@chat ines|Inès Haddad|I
+I: Léa ??? Enfin ! Ton téléphone est allumé ! // Léa??? Finally! Your phone is on!
+> Ce n'est pas Léa. J'ai trouvé son téléphone. // This isn't Léa. I found her phone.
+  I: Attends. Quoi ? // Wait. What?
+  I: Trouvé où ? Et c'est qui, « je » ? // Found it where? And who is "I"?
+> Je viens d'hériter de l'immeuble. // I've just inherited the building.
+  I: Ah, la famille d'Odette ! Elle parlait de toi tout le temps. // Ah, Odette's family! She talked about you all the time.
+  I: Mais pourquoi est-ce que tu as le téléphone de Léa ? // But why do you have Léa's phone?
+I: Moi, c'est Inès. Sa meilleure amie depuis le cégep. // I'm Inès. Her best friend since college.
+I: ~ Écoute, je suis {infirmière|nurse}, je travaille de nuit, je dors mal. Et là, je dors encore plus mal. Léa répond toujours en deux minutes. Toujours. Ça fait cinq jours. // Listen, I'm a nurse, I work nights, I sleep badly. And now I'm sleeping even worse. Léa always answers within two minutes. Always. It's been five days.
+> Elle est au Mexique, non ? // She's in Mexico, isn't she?
+  I: C'est ce que dit son dernier message. Moi, je n'y crois pas. // That's what her last post says. I don't believe it.
+> Tu as appelé la police ? // Did you call the police?
+  I: Oui. Ils disent qu'une adulte a le droit de partir en vacances. // Yes. They say an adult is allowed to go on vacation.
+*B I: Le mois dernier, elle m'a laissé son {passeport|passport} pour le {renouveler|renew}. Il est encore chez moi, sur mon frigo. // Last month she left me her passport to renew it. It's still at my place, on my fridge.
+I: Et son chat Poutine est toujours dans l'immeuble. Elle ne part jamais sans demander à quelqu'un de {s'occuper de|take care of} lui. // And her cat Poutine is still in the building. She never leaves without asking someone to look after him.
+> Je vais regarder dans son téléphone. // I'll look through her phone.
+  I: Merci. Et si tu trouves des photos de moi à la plage, tu les effaces. // Thank you. And if you find photos of me at the beach, delete them.
+> Elle appelle vraiment son chat Poutine ? // She really calls her cat Poutine?
+  I: Il est brun, il est mou, et tout le monde l'aime. C'est logique. // He's brown, he's soft, and everyone loves him. It makes sense.
+@ask Deux choses ne vont pas ensemble. Lesquelles ? // Two things don't fit together. Which ones?
+@hint Pour aller au Mexique en avion, il faut un document. // To fly to Mexico, you need a document.
+@solve Sans passeport, Léa n'a jamais pris cet avion. // Without a passport, Léa never took that plane.
++ Léa n'a pas pu quitter le pays. // Léa couldn't have left the country.
+- Léa est partie avec le passeport d'Inès. // Léa left with Inès's passport.
+- Inès a oublié de rendre les clés. // Inès forgot to return the keys.
+@end Le téléphone vibre encore. Un certain Théo écrit : « Arrête de lire ses messages. » // The phone buzzes again. Someone called Théo writes: "Stop reading her messages."
+
+@ep 2|L'ex|Food, work
+@intro Théo Gagnon, cuisinier, 31 ans. Dans le téléphone de Léa, son nom est suivi d'un petit couteau. // Théo Gagnon, cook, 31. In Léa's phone, his name is followed by a little knife.
+@post T|il y a 3 semaines|kitchen|640
+Nouveau {menu|menu} ce soir au Petit Four. Trois {plats|dishes}, zéro compromis. // New menu tonight at Le Petit Four. Three dishes, zero compromise.
+Le {serveur|waiter} a démissionné, alors c'est moi qui apporte les {assiettes|plates}. Soyez patients. // The waiter quit, so I'm the one bringing the plates. Be patient.
+@c L: Et les oignons ? // And the onions?
+@c T: On ne parle plus des oignons. // We don't talk about the onions anymore.
+@post L|il y a 2 semaines|dinner|1 977
+Petite confession du dimanche. // A little Sunday confession.
+*B Hier soir, j'ai {soupé|had supper} chez Théo. Il a encore brûlé les {oignons|onions}. // Last night I had supper at Théo's. He burned the onions again.
+C'était délicieux quand même. Ne lui dites pas. // It was delicious anyway. Don't tell him.
+@c I: LÉA. Tu m'avais promis. // LÉA. You promised me.
+@c L: C'était juste un souper ! // It was just supper!
+@chat theo|Théo Gagnon|T
+T: Arrête de lire ses messages. // Stop reading her messages.
+> Tu sais où elle est ? // Do you know where she is?
+  T: Non. Et si je le savais, je ne te le dirais pas. // No. And if I did, I wouldn't tell you.
+> Bonjour à toi aussi. // Hello to you too.
+  T: Bonjour. Arrête de lire ses messages, s'il te plaît. C'est mieux ? // Hello. Stop reading her messages, please. Is that better?
+T: Léa et moi, c'est fini. Elle m'a {quitté|left, broke up with} en juillet, devant mon propre restaurant. // Léa and I are over. She left me in July, outside my own restaurant.
+*A T: Je ne lui ai pas parlé depuis l'été. Pas un mot. // I haven't spoken to her since the summer. Not a word.
+> Tu as l'air fâché. // You seem angry.
+  T: Je suis cuisinier. J'ai toujours l'air fâché. // I'm a cook. I always look angry.
+> Tu l'aimes encore ? // Do you still love her?
+  T: Je travaille soixante heures par {semaine|week}. Je n'ai pas le temps d'aimer. // I work sixty hours a week. I don't have time to love.
+T: ~ Bon. Vendredi matin, j'étais au marché, à six heures, pour les légumes. J'ai une {facture|receipt, bill} pour le prouver. Demande à n'importe qui. // Fine. Friday morning I was at the market, at six, for the vegetables. I have a receipt to prove it. Ask anyone.
+T: Maintenant, j'ai douze tables et un {four|oven} en panne. Au revoir. // Now I have twelve tables and a broken oven. Goodbye.
+@chat ines|Inès Haddad|I
+I: Alors ? Tu as parlé à Monsieur Oignon ? // So? Did you talk to Mister Onion?
+> Il est charmant. // He's charming.
+  I: Il est charmant comme une porte fermée. // He's as charming as a closed door.
+> Il cache quelque chose. // He's hiding something.
+  I: Évidemment. Mais quoi ? // Obviously. But what?
+I: Il a perdu deux {employés|employees} ce mois-ci et il {doit|owes} de l'argent à tout le monde. Il a besoin d'aide, pas d'une enquête. // He lost two employees this month and owes money to everyone. He needs help, not an investigation.
+I: Mais vérifie ce qu'il dit. Il ment très mal, c'est sa seule qualité. // But check what he says. He's a terrible liar; it's his only good quality.
+@ask Théo ne dit pas tout. Quelle phrase est fausse, et qu'est-ce qui le prouve ? // Théo isn't telling everything. Which line is false, and what proves it?
+@hint Regarde ce que Léa a publié un dimanche. // Look at what Léa posted one Sunday.
+@solve Ils ont soupé ensemble il y a deux semaines. Théo l'a donc vue après l'été. // They had supper together two weeks ago. So Théo saw her after the summer.
+- Théo a volé la recette de Léa. // Théo stole Léa's recipe.
++ Théo et Léa se voyaient en secret. // Théo and Léa were seeing each other in secret.
+- Léa travaillait au restaurant de Théo. // Léa worked at Théo's restaurant.
+@end Théo répond enfin : « D'accord. Elle m'a appelé jeudi soir. Elle avait peur de quelqu'un dans l'immeuble. » // Théo finally answers: "OK. She called me Thursday night. She was afraid of someone in the building."
+
+@ep 3|Lait d'avoine|Shopping, health
+@intro Madame Bouchard habite au premier étage depuis 1974. Elle sait tout, elle entend tout, et elle a décidé de t'écrire. // Madame Bouchard has lived on the first floor since 1974. She knows everything, hears everything, and has decided to write to you.
+@post L|il y a 6 semaines|cafe|2 054
+Mon {épicerie|groceries} de la semaine : du café, encore du café, et trois litres de lait d'avoine. // My groceries this week: coffee, more coffee, and three litres of oat milk.
+Oui, je bois ça tous les jours. Non, je ne veux pas en parler. // Yes, I drink it every day. No, I don't want to talk about it.
+@c B: Du lait de carton ! Pauvre petite. // Cardboard milk! Poor thing.
+@post E|hier|grocery|12
+Épicerie Leduc : votre {livraison|delivery} est arrivée ! // Leduc Grocery: your delivery has arrived!
+*A {Commande|Order} de Mme H. Bouchard : trois litres de lait d'avoine, café moulu, une brosse à dents. // Order for Mrs. H. Bouchard: three litres of oat milk, ground coffee, one toothbrush.
+{Rabais|Discount} de cette semaine : deux soupes pour le {prix|price} d'une. // This week's discount: two soups for the price of one.
+@chat bouchard|Huguette Bouchard|B
+B: Bonjour, c'est Huguette du 1. J'écris avec un seul doigt, alors un peu de patience, s'il vous plaît. // Hello, it's Huguette from number 1. I type with one finger, so a little patience, please.
+> Bonjour madame Bouchard ! Comment allez-vous ? // Hello Mrs. Bouchard! How are you?
+  B: Mon genou me fait mal, mon {médecin|doctor} est en vacances et la {pharmacie|pharmacy} ferme à cinq heures. À part ça, très bien. // My knee hurts, my doctor is on vacation and the pharmacy closes at five. Other than that, very well.
+> Vous avez vu Léa cette semaine ? // Have you seen Léa this week?
+  B: Moi ? Je ne vois rien, je n'entends rien. J'ai 78 ans. // Me? I see nothing, I hear nothing. I'm 78.
+B: ~ Léa, c'est une bonne petite. Elle m'aide avec mes {ordonnances|prescriptions}, elle descend mes poubelles. Mais elle mange mal ! Je lui dis toujours : une soupe chaude, ça {guérit|cures} tout. // Léa is a good girl. She helps me with my prescriptions, she takes down my garbage. But she eats badly! I always tell her: a hot soup cures everything.
+*B B: Moi, le lait d'avoine, jamais de ma vie. Ça goûte la boîte. // Me, oat milk, never in my life. It tastes like the box.
+> Vous vivez seule ? // Do you live alone?
+  B: Toute seule, oui. Avec mes {médicaments|medicine} et ma télévision. // All alone, yes. With my medicine and my television.
+> C'est vous qui nourrissez Poutine ? // Are you the one feeding Poutine?
+  B: Quelqu'un doit le faire. Il a mangé la moitié d'un jambon hier. // Someone has to. He ate half a ham yesterday.
+B: Bon, je vous laisse, mon émission commence. Ne montez pas au dernier étage, le {plancher|floor} est dangereux. // Well, I'll leave you, my show is starting. Don't go up to the top floor, the floor is dangerous.
+@chat ines|Inès Haddad|I
+I: Mme Bouchard t'a parlé du dernier étage ? // Did Mrs. Bouchard mention the top floor?
+> Oui. Elle dit que c'est dangereux. // Yes. She says it's dangerous.
+  I: Bizarre. À moi, elle a dit qu'il y avait des rats. // Weird. She told me there were rats.
+> Non, on a parlé de jambon. // No, we talked about ham.
+  I: Normal. Avec elle, tout finit par le jambon. // Of course. With her, everything ends in ham.
+I: Je suis à l'{urgence|emergency room} jusqu'à minuit. Écris-moi si tu trouves quelque chose. // I'm in the ER until midnight. Write to me if you find something.
+@ask Madame Bouchard cache quelque chose dans son panier. // Mrs. Bouchard is hiding something in her basket.
+@hint Compare ce qu'elle achète et ce qu'elle déteste. // Compare what she buys and what she hates.
+@solve Elle déteste le lait d'avoine, mais elle en achète trois litres. Ce n'est pas pour elle. // She hates oat milk, but she buys three litres of it. It isn't for her.
+- Elle prépare une fête pour l'immeuble. // She's preparing a party for the building.
+- L'épicerie a fait une erreur d'adresse. // The grocery store got the address wrong.
++ Elle fait des courses pour quelqu'un d'autre. // She's shopping for someone else.
+@end Tu lui demandes. Elle répond : « C'est pour le chat. » Une brosse à dents, pour un chat ? // You ask her. She replies: "It's for the cat." A toothbrush, for a cat?
+
+@ep 4|Le manteau beige|Housing, money
+@intro Une enveloppe épaisse t'attend dans l'entrée. Quelqu'un veut acheter ton immeuble, et vite. // A thick envelope is waiting for you in the entrance. Someone wants to buy your building, and fast.
+@post P|il y a 2 jours|condo|311
+Pelletier Immobilier transforme votre {quartier|neighbourhood} ! // Pelletier Real Estate is transforming your neighbourhood!
+Bientôt ici : soixante {logements|housing units} modernes, un gym, et un parking souterrain. // Coming soon: sixty modern units, a gym, and underground parking.
+Les {locataires|tenants} actuels recevront une aide pour {déménager|move out}. // Current tenants will receive help to move out.
+@c S: « Une aide » = 200 dollars et une boîte en carton. // "Help" = 200 dollars and a cardboard box.
+@post L|il y a 3 semaines|hallway|2 760
+L'homme au manteau beige est revenu hier. // The man in the beige coat came back yesterday.
+Il m'a offert dix mille dollars pour {résilier|cancel, terminate} mon {bail|lease}. J'ai dit non. Il a souri. // He offered me ten thousand dollars to end my lease. I said no. He smiled.
+Je n'aime pas les gens qui sourient quand on leur dit non. // I don't like people who smile when you tell them no.
+*A @c B: C'est monsieur Pelletier ! Il m'a laissé sa carte et une boîte de chocolats. // That's Mr. Pelletier! He left me his card and a box of chocolates.
+@c L: Vous avez mangé les chocolats ?? // You ate the chocolates??
+@chat pelletier|Marc-André Pelletier|P
+P: Bonjour. Je souhaite vous présenter mes condoléances, et une offre. // Hello. I'd like to offer you my condolences, and an offer.
+P: Deux millions pour l'immeuble. Le {toit|roof} coule, le {chauffage|heating} est vieux. Vous n'avez pas les {moyens|means, money} de le réparer. // Two million for the building. The roof leaks, the heating is old. You can't afford to repair it.
+> Je vais y réfléchir. // I'll think about it.
+  P: Bien sûr. Vous avez jusqu'à vendredi. // Of course. You have until Friday.
+> L'immeuble n'est pas à vendre. // The building isn't for sale.
+  P: Tout est à vendre. C'est une question de prix. // Everything is for sale. It's a question of price.
+> Où est Léa Marchand ? // Where is Léa Marchand?
+  P: Qui ? // Who?
+P: ~ Soyons raisonnables. Les {impôts|taxes} montent, votre {hypothèque|mortgage} aussi. Dans un an, cet immeuble vous coûtera plus cher que ma proposition. Moi, je vous offre la tranquillité. // Let's be reasonable. Taxes are going up, and so is your mortgage. In a year this building will cost you more than my offer. What I'm offering you is peace of mind.
+*B P: Quant à cette Mme Marchand, je ne l'ai jamais rencontrée. // As for this Ms. Marchand, I have never met her.
+P: Mon assistante vous enverra le contrat. Bonne journée. // My assistant will send you the contract. Good day.
+@chat sofiane|Sofiane, appart 5|S
+S: Salut ! Sofiane, du 5. J'étudie en informatique et je répare le wifi de tout le monde, gratuitement, contre ma volonté. // Hi! Sofiane, from number 5. I study computer science and I fix everyone's wifi, for free, against my will.
+> Tu connais Pelletier ? // Do you know Pelletier?
+  S: Il a {augmenté|raised} mon loyer dans mon ancien immeuble. Deux fois. // He raised my rent in my old building. Twice.
+> Tu étais ami avec Léa ? // Were you friends with Léa?
+  S: Elle me filmait quand je tombais dans l'escalier. Donc oui. // She filmed me falling down the stairs. So yes.
+S: Si tu vends, on perd tous notre {loyer|rent} raisonnable. Aucune pression. Un peu de pression. // If you sell, we all lose our reasonable rent. No pressure. A little pressure.
+@ask Monsieur Pelletier est très poli. Il ment aussi très poliment. // Mr. Pelletier is very polite. He also lies very politely.
+@hint Qui portait le manteau beige ? // Who was wearing the beige coat?
+@solve L'homme au manteau beige, c'est Pelletier. Il a rencontré Léa, et elle lui a dit non. // The man in the beige coat is Pelletier. He met Léa, and she told him no.
++ Pelletier voulait que Léa quitte son appartement. // Pelletier wanted Léa to leave her apartment.
+- Pelletier voulait louer l'appartement de Léa. // Pelletier wanted to rent Léa's apartment.
+- Mme Bouchard a vendu l'immeuble. // Mrs. Bouchard sold the building.
+@end Dans les brouillons de Léa, il y a une vidéo jamais publiée. Son titre : « Derrière le miroir. » // In Léa's drafts there's a video she never posted. Its title: "Behind the mirror."
+
+@ep 5|Derrière le miroir|Culture, heritage
+@intro Le brouillon dure onze secondes. On y voit des mains, un miroir, et un très vieux morceau de toile. // The draft lasts eleven seconds. You see hands, a mirror, and a very old piece of canvas.
+@post L|brouillon, 14 octobre|painting|0
+J'ai enlevé le {cadre|frame} du miroir d'Odette. // I took off the frame of Odette's mirror.
+*A Derrière, il y avait ce petit {tableau|painting} : une femme en rouge devant une fenêtre. // Behind it was this little painting: a woman in red in front of a window.
+Il est signé. Je ne dis rien avant de parler à un {expert|expert}. // It's signed. I'm not saying anything until I talk to an expert.
+@post M|il y a 1 mois|museum|4 890
+{Exposition|Exhibition} : « Les disparus ». Vingt {œuvres|works of art} volées qu'on cherche encore. // Exhibition: "The Missing." Twenty stolen works still being sought.
+La plus célèbre : La Femme à la fenêtre, volée en 1987, un soir de tempête. // The most famous: Woman at the Window, stolen in 1987 on a stormy night.
+{Entrée|Admission} gratuite le premier dimanche du mois. // Free admission on the first Sunday of the month.
+@c G: Une perte tragique pour notre {patrimoine|heritage}. // A tragic loss for our heritage.
+@chat gerard|Gérard Lemieux, antiquaire|G
+G: Cher collègue, permettez-moi. J'ai conseillé votre tante pendant vingt ans. // Dear colleague, allow me. I advised your aunt for twenty years.
+> Vous connaissiez bien Odette ? // Did you know Odette well?
+  G: C'était une femme {remarquable|remarkable}. Têtue, mais remarquable. // She was a remarkable woman. Stubborn, but remarkable.
+> Que voulez-vous ? // What do you want?
+  G: Quelle franchise ! On croirait entendre Odette. // How direct! You sound just like Odette.
+G: ~ Je vais être honnête avec vous. Un petit tableau m'appartient, et il est resté dans votre boutique. Une femme en rouge, à la fenêtre. Rien de précieux. Une simple valeur {sentimentale|sentimental}. // I'll be honest with you. A small painting belongs to me, and it was left in your shop. A woman in red, at the window. Nothing valuable. Purely sentimental.
+*B G: Je l'ai acheté à Québec, en novembre. J'ai seulement oublié de le reprendre. // I bought it in Québec City, in November. I simply forgot to pick it up.
+> Vous avez une preuve d'achat ? // Do you have proof of purchase?
+  G: Entre gens de {goût|taste}, on se fait confiance. // Among people of taste, we trust each other.
+> Pourquoi c'est si urgent ? // Why is it so urgent?
+  G: Urgent ? Qui a dit urgent ? Demain matin serait parfait. // Urgent? Who said urgent? Tomorrow morning would be perfect.
+G: Et si vous parlez à la jeune Léa, dites-lui que je ne suis pas fâché. // And if you speak to young Léa, tell her I'm not angry.
+@chat theo|Théo Gagnon|T
+T: Je t'ai apporté une soupe. Elle est devant ta porte. Ne me remercie pas. // I brought you a soup. It's outside your door. Don't thank me.
+> Merci, Théo. // Thank you, Théo.
+  T: J'ai dit de ne pas me remercier. // I said not to thank me.
+> Elle est à l'oignon ? // Is it onion?
+  T: … Oui. // …Yes.
+T: Léa m'a dit une chose, jeudi. « Si le monsieur avec la canne vient, je monte. » Je n'ai pas compris. // Léa told me something on Thursday. "If the gentleman with the cane comes, I'm going up." I didn't understand.
+@ask Gérard parle très bien. Mais les dates parlent mieux. // Gérard speaks very well. But dates speak better.
+@hint Octobre vient avant novembre. // October comes before November.
+@solve Léa a trouvé le tableau en octobre. Gérard n'a pas pu l'acheter en novembre. // Léa found the painting in October. Gérard can't have bought it in November.
+- Le tableau est un cadeau d'Odette à Gérard. // The painting is a gift from Odette to Gérard.
++ Gérard veut récupérer une œuvre volée. // Gérard wants to get a stolen work back.
+- Gérard travaille pour le musée. // Gérard works for the museum.
+@end « Je monte. » Mais au-dessus du 9, il n'y a que le 10. Et le 10 est vide. // "I'm going up." But above number 9 there's only number 10. And number 10 is empty.
+
+@ep 6|Le 10 est vide|Technology, energy
+@intro Le groupe des locataires explose. Il fait froid, le wifi est lent, et chacun accuse son voisin. // The tenants' group chat is blowing up. It's cold, the wifi is slow, and everyone is blaming their neighbour.
+@post S|hier|cables|88
+Pour la dixième fois : non, le wifi n'est pas « fatigué ». // For the tenth time: no, the wifi isn't "tired."
+Changez vos {mots de passe|passwords}. « Poutine123 » n'est pas {sécuritaire|secure}. // Change your passwords. "Poutine123" isn't secure.
+@c B: Comment connaissez-vous mon mot de passe ? // How do you know my password?
+@post H|il y a 4 jours|snowstreet|1 204
+Hydro-Montréal-Nord : grand froid cette semaine. Merci de réduire votre {consommation|consumption} entre 16 h et 20 h. // Hydro: extreme cold this week. Please reduce your consumption between 4 and 8 p.m.
+Baissez le chauffage, {éteignez|turn off} les lumières inutiles. // Turn down the heat, turn off unnecessary lights.
+@chat groupe|Locataires (7)|B
+B: Il fait seize degrés chez moi. Je porte deux chandails et un chat. // It's sixteen degrees at my place. I'm wearing two sweaters and a cat.
+S: La {facture d'électricité|electricity bill} a doublé, pourtant personne ne chauffe. C'est étrange. // The electricity bill has doubled, yet nobody is heating. It's strange.
+> Est-ce que quelqu'un utilise le 10 ? // Is anyone using number 10?
+  *A B: Le 10 est vide depuis cinq ans ! Il n'y a personne là-haut. Personne. // Number 10 has been empty for five years! There's nobody up there. Nobody.
+> Il faut {économiser|save} l'énergie. // We need to save energy.
+  *A B: Bien dit ! Et inutile de chercher au 10 : il est vide depuis cinq ans. Il n'y a personne là-haut. // Well said! And no point looking in number 10: it's been empty for five years. There's nobody up there.
+S: Madame Bouchard, personne n'a parlé de quelqu'un… // Mrs. Bouchard, nobody mentioned anybody…
+B: Mon émission commence. // My show is starting.
+@chat sofiane|Sofiane, appart 5|S
+S: Bon, en privé. J'ai regardé le {routeur|router}. // OK, in private. I looked at the router.
+*B S: ~ Chaque nuit, vers deux heures, un {appareil|device} se connecte depuis le dernier étage. Appartement 10. Il regarde des vidéos de rénovation, puis il se déconnecte à six heures. // Every night, around two, a device connects from the top floor. Apartment 10. It watches renovation videos, then disconnects at six.
+> Un fantôme qui aime la rénovation ? // A ghost who likes renovation?
+  S: Honnêtement, c'est le meilleur genre de fantôme. // Honestly, that's the best kind of ghost.
+> Tu peux savoir qui c'est ? // Can you find out who it is?
+  S: Je pourrais. Mais ce serait une question de {vie privée|privacy}. Et j'ai peur. // I could. But it would be a privacy issue. And I'm scared.
+S: L'appareil s'appelle « LéaPad ». Je dis ça, je dis rien. // The device is called "LéaPad." I'm just saying.
+@ask Quelqu'un dit que le 10 est vide. Quelque chose dit le contraire. // Someone says number 10 is empty. Something says otherwise.
+@hint Les fantômes n'utilisent pas le wifi. // Ghosts don't use wifi.
+@solve Le 10 n'est pas vide : quelqu'un s'y connecte toutes les nuits. // Number 10 isn't empty: someone goes online there every night.
+- Sofiane a oublié sa tablette au 10. // Sofiane forgot his tablet in number 10.
+- Mme Bouchard regarde des vidéos la nuit. // Mrs. Bouchard watches videos at night.
++ Quelqu'un se cache au dernier étage. // Someone is hiding on the top floor.
+@end Tu montes. Sous la porte du 10, il y a de la lumière. Puis elle s'éteint. // You go up. Under door 10 there's a light. Then it goes out.
+
+@ep 7|Soir de tempête|Law, media, weather
+@intro L'agente Dubé a finalement ouvert un dossier. Elle a l'air fatiguée, et très intéressée. // Officer Dubé has finally opened a file. She looks tired, and very interested.
+@post N|il y a 6 jours|storm|7 310
+{Tempête|Storm} : quarante centimètres de neige vendredi, les écoles sont fermées. // Storm: forty centimetres of snow on Friday, schools are closed.
+*A Le match de hockey de vendredi soir est {annulé|cancelled}. // Friday night's hockey game is cancelled.
+Les {autorités|authorities} demandent aux gens d'éviter les déplacements. // Authorities are asking people to avoid travel.
+@c T: J'ai ouvert le restaurant quand même. Un client. Il voulait les toilettes. // I opened the restaurant anyway. One customer. He wanted the bathroom.
+@post N|aujourd'hui|newspaper|5 522
+Tableau volé en 1987 : la police {enquête|is investigating} de nouveau. // Painting stolen in 1987: police are investigating again.
+Un {témoin|witness} anonyme aurait vu l'œuvre à Montréal cet automne. // An anonymous witness reportedly saw the work in Montréal this fall.
+La {récompense|reward} atteint maintenant 100 000 dollars. // The reward now stands at 100,000 dollars.
+@chat dube|Agente Caroline Dubé|D
+D: Bonjour, ici l'agente Dubé. Inès Haddad m'a appelée onze fois. Onze. // Hello, this is Officer Dubé. Inès Haddad has called me eleven times. Eleven.
+> Elle est très motivée. // She's very motivated.
+  D: C'est une façon de le dire. // That's one way to put it.
+> Allez-vous enfin chercher Léa ? // Are you finally going to look for Léa?
+  D: C'est pour ça que je vous écris. // That's why I'm writing to you.
+D: ~ Vendredi soir, quelqu'un a {cambriolé|burgled} votre boutique. La serrure est intacte, donc cette personne avait une clé. J'ai besoin de savoir qui était où, vendredi soir. // On Friday night someone burgled your shop. The lock is intact, so that person had a key. I need to know who was where on Friday night.
+D: Si vous avez des {preuves|evidence}, ne les publiez pas. Envoyez-les-moi. // If you have evidence, don't post it. Send it to me.
+@chat gerard|Gérard Lemieux, antiquaire|G
+G: La police m'a posé des questions. À moi ! Un homme de mon âge ! // The police asked me questions. Me! A man my age!
+> Où étiez-vous vendredi soir ? // Where were you on Friday night?
+  *B G: Au match de hockey, voyons. Toute la soirée. Quelle ambiance ! // At the hockey game, of course. All evening. What an atmosphere!
+> Vous semblez nerveux. // You seem nervous.
+  *B G: Nerveux ? Pas du tout. Vendredi soir, j'étais au match de hockey. Quelle ambiance ! // Nervous? Not at all. On Friday night I was at the hockey game. What an atmosphere!
+G: Nous avons gagné, je crois. Ou perdu. L'important, c'est de {participer|take part}. // We won, I think. Or lost. What matters is taking part.
+G: Si vous m'accusez sans preuve, je connais un excellent {avocat|lawyer}. // If you accuse me without evidence, I know an excellent lawyer.
+@ask Où était vraiment Gérard vendredi soir ? // Where was Gérard really on Friday night?
+@hint Vérifie la météo, puis le sport. // Check the weather, then the sports.
+@solve Le match a été annulé à cause de la tempête. L'alibi de Gérard fond comme la neige. // The game was cancelled because of the storm. Gérard's alibi melts like snow.
++ Gérard n'a pas d'alibi pour vendredi soir. // Gérard has no alibi for Friday night.
+- Gérard a passé la soirée avec l'agente Dubé. // Gérard spent the evening with Officer Dubé.
+- La boutique était ouverte pendant la tempête. // The shop was open during the storm.
+@end Trois heures du matin. Un nouveau numéro t'écrit : « Tu poses les bonnes questions. Porte 10. Apporte du lait d'avoine. » // Three in the morning. A new number writes to you: "You're asking the right questions. Door 10. Bring oat milk."
+
+@ep 8|Porte 10|Everything meets
+@intro Tu montes, un litre de lait d'avoine à la main. La porte s'ouvre avant que tu frappes. // You go up, a litre of oat milk in hand. The door opens before you knock.
+@post L|privé, cette nuit|attic|1
+Jour 9 dans le {grenier|attic}. J'ai lu tous les livres d'Odette. Même celui sur les champignons. // Day 9 in the attic. I've read all of Odette's books. Even the one about mushrooms.
+Je ne pouvais pas aller à la police : je n'avais pas de preuve, juste un tableau volé entre les mains. // I couldn't go to the police: I had no evidence, just a stolen painting in my hands.
+Alors j'ai laissé mon téléphone au 9, et j'ai {espéré|hoped} que quelqu'un de curieux le trouve. // So I left my phone in number 9 and hoped someone curious would find it.
+@post K|messagerie vocale, jeudi 21 h|voicemail|2
+Message reçu par erreur sur la ligne de la boutique. // Message left by mistake on the shop's line.
+*A « Gérard, c'est Marc-André. La fille a trouvé le tableau. Tu entres vendredi, je m'occupe de l'immeuble. Comme d'habitude, on {partage|split} en deux. » // "Gérard, it's Marc-André. The girl found the painting. You go in on Friday, I'll take care of the building. As usual, we split it in two."
+@chat lea|Léa Marchand|L
+L: Salut. Alors c'est toi, la personne qui lit mes messages depuis une semaine. // Hi. So you're the one who's been reading my messages for a week.
+> Tu m'as fait très peur. // You really scared me.
+  L: Désolée. J'ai eu peur aussi, si ça te {console|comforts}. // Sorry. I was scared too, if that's any comfort.
+> Tu dois une explication à Inès. // You owe Inès an explanation.
+  L: Je sais. Elle va me tuer, puis me nourrir. // I know. She's going to kill me, then feed me.
+L: ~ Madame Bouchard m'apporte à manger depuis le début. Elle frappe trois fois et elle dit « service aux chambres ». Cette femme est une légende. Et Poutine a pris trois kilos. // Mrs. Bouchard has been bringing me food from the start. She knocks three times and says "room service." That woman is a legend. And Poutine has gained three kilos.
+L: Il me manque une chose : prouver que Gérard et Pelletier travaillent {ensemble|together}. // I'm missing one thing: proof that Gérard and Pelletier work together.
+@chat pelletier|Marc-André Pelletier|P
+P: Vendredi arrive. Avez-vous signé ? // Friday is coming. Have you signed?
+> Pas encore. Vous connaissez Gérard Lemieux ? // Not yet. Do you know Gérard Lemieux?
+  *B P: Lemieux ? Ce nom ne me dit rien. Je ne connais aucun antiquaire. // Lemieux? The name doesn't ring a bell. I don't know any antique dealers.
+> Je signe si vous répondez : qui est Gérard Lemieux ? // I'll sign if you answer: who is Gérard Lemieux?
+  *B P: Aucune idée. Je ne connais aucun antiquaire. Signez, s'il vous plaît. // No idea. I don't know any antique dealers. Please sign.
+P: Le temps, c'est de l'argent. Surtout le mien. // Time is money. Especially mine.
+@ask Relie les deux hommes. Pour de bon, cette fois. // Connect the two men. For good, this time.
+@hint Écoute la messagerie de la boutique. // Listen to the shop's voicemail.
+@solve Pelletier a laissé un message à Gérard. Ils partagent tout depuis des années, même les ennuis. // Pelletier left Gérard a message. They've shared everything for years, even trouble.
+- Pelletier et Gérard sont frères. // Pelletier and Gérard are brothers.
++ Pelletier et Gérard préparaient le vol ensemble. // Pelletier and Gérard planned the theft together.
+- Pelletier voulait dénoncer Gérard à la police. // Pelletier wanted to turn Gérard in to the police.
+@end L'agente Dubé arrête les deux hommes devant la boutique. Léa filme tout. Le lendemain, le musée appelle : le tableau est un faux. Au dos, une écriture que tu connais : « Bien essayé. Odette. » // Officer Dubé arrests the two men outside the shop. Léa films everything. The next day, the museum calls: the painting is a fake. On the back, handwriting you know: "Nice try. Odette."
