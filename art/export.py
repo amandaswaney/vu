@@ -6,5 +6,8 @@ ks = ['suitcase_','mirror','kitchen','dinner','cafe','grocery','condo','hallway'
 for k in ks:
     f = R / f'{k}.png'
     if not f.exists(): miss.append(k); f = R / f'd_{k}.png'
-    if f.exists(): Image.open(f).convert('RGB').save(O / f'{k}.webp', quality=88, method=6)
+    if not f.exists(): continue
+    im = Image.open(f).convert('RGB'); w, h = im.size
+    if k[:2] == 'o_': im = im.crop((w // 20, 0, w - w // 20, h - h // 10))  # drop the dark strip under the turntable
+    im.save(O / f'{k}.webp', quality=88, method=6)
 print('missing finals:', *miss)

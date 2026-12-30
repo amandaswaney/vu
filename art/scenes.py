@@ -126,7 +126,7 @@ def street(storm=False):
     for i in range(4): y = i * 2.8 - .8; cyl(-1.75, y, 0, .05, 2.6, mat('#1a2024', .4, .6)); sph(-1.75, y, 2.7, .14, mat('#ffdca8', .3, emit=14)); bulb(-1.75, y, 2.5, 60)
     for i, c in enumerate(('#8a2f2a', '#c9b08a')): 
         y = .4 + i * 2.6; box(1.45, y, .12, .85, 1.7, .42, mat(c, .25, coat=1), bev=.12); box(1.45, y + .1, .5, .72, .95, .36, mat('#1a2230', .1, coat=1), bev=.12); box(1.45, y + .1, .84, .7, .9, .1, mat('#eef2fa', .8), bev=.05)
-    flakes(500 if storm else 260, (-3, 3), (-5, 8), (0, 5), .03 if storm else .018); area(0, -8, 6, 5, 200, '#9fb8ff', (0, 2, 1))
+    flakes(500 if storm else 260, (-3, 3), (-2.5, 8), (0, 5), .03 if storm else .018); area(0, -8, 6, 5, 200, '#9fb8ff', (0, 2, 1))
 @scene
 def snowstreet(): street(); cam((-.2, -6.5, 1.7), (.1, 3, 1.6), 38, 3, (0, 1.5, 1.5))
 @scene

@@ -118,7 +118,7 @@ def snow(w=14, d=10, y=0):
     return fin(o, mat('#e6ecf6', .7, tex='noise', c2='#d5deee', scale=60, bump=.1), None, 0, True)
 def flakes(n, bx, by, bz, r=.012):
     m = mat('#ffffff', .8, emit=.5)
-    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=r); a = bpy.context.object; a.data.materials.append(m); a.location = (0, 0, -50)
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=3, radius=r); a = bpy.context.object; bpy.ops.object.shade_smooth(); a.data.materials.append(m); a.location = (0, 0, -50)
     for _ in range(n):
         o = D.objects.new('f', a.data); bpy.context.collection.objects.link(o); o.location = (random.uniform(*bx), random.uniform(*by), random.uniform(*bz)); k = random.uniform(.6, 1.7); o.scale = (k, k, k)
 def cat(x, y, z, rot=0, s=1):
