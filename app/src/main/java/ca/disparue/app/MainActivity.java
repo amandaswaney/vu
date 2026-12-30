@@ -17,6 +17,7 @@ import android.speech.tts.TextToSpeech;
 import android.view.WindowInsets;
 import android.webkit.JavascriptInterface;
 import android.webkit.PermissionRequest;
+import android.webkit.RenderProcessGoneDetail;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
@@ -71,6 +72,8 @@ public class MainActivity extends Activity {
                 startActivity(new Intent(Intent.ACTION_VIEW, r.getUrl()));
                 return true;
             }
+            /** Android may kill the page to free memory. Progress is saved after every step, so open it again. */
+            @Override public boolean onRenderProcessGone(WebView v, RenderProcessGoneDetail d) { root.removeView(v); v.destroy(); recreate(); return true; }
             @Override public void onPageFinished(WebView v, String url) { insets(); }
         });
         web.setWebChromeClient(new WebChromeClient() {
@@ -104,7 +107,7 @@ public class MainActivity extends Activity {
 
     @Override protected void onResume() { super.onResume(); web.onResume(); cancel(); }
     @Override protected void onPause() { if (tts != null) tts.stop(); super.onPause(); }
-    @Override protected void onDestroy() { if (tts != null) { tts.shutdown(); tts = null; } web.destroy(); super.onDestroy(); }
+    @Override protected void onDestroy() { if (tts != null) { tts.shutdown(); tts = null; } try { web.destroy(); } catch (RuntimeException gone) { /* already closed */ } super.onDestroy(); }
 
     private PendingIntent ping(String title, String text) {
         Intent i = new Intent(this, Ping.class).putExtra("title", title).putExtra("text", text);

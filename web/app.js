@@ -26,7 +26,7 @@ const au = new Audio(); let auKey = null, auDone = null;
 function play(k, done) {
   if (!k) return done?.();
   if (auKey === k && !au.paused) { stopAudio(); return; }
-  stopAudio(); auKey = k; auDone = done; au.src = `audio/${k}.mp3`; au.play().catch(e => { if (auKey !== k || e.name === 'AbortError') return; stopAudio(); tip('Le son ne passe pas. Touche encore une fois.'); }); mark();
+  stopAudio(); auKey = k; auDone = done; fetch(`audio/${k}.mp3`).then(r => { if (!r.ok) throw new Error('missing'); return r.blob(); }).then(b => { if (auKey !== k) return; URL.revokeObjectURL(au.src); au.src = URL.createObjectURL(b); return au.play(); }).catch(e => { if (auKey !== k || e.name === 'AbortError') return; stopAudio(); tip('Le son ne passe pas. Touche encore une fois.'); }); mark();
 }
 function stopAudio() { au.pause(); auKey = null; auDone = null; mark(); }
 au.onended = () => { const d = auDone; auKey = null; auDone = null; mark(); d?.(); };
