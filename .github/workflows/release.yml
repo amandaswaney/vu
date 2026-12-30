@@ -1,0 +1,66 @@
+name: Build and sign
+
+# Every push to main builds the app, signs it with the same key each time, and publishes it.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', 'test/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Unpack the signing key
+        env:
+          SIGNING: ${{ secrets.SIGNING }}
+        run: |
+          if [ -z "$SIGNING" ]; then echo "::error::Add the SIGNING secret under Settings, Secrets and variables, Actions."; exit 1; fi
+          umask 077; mkdir "$RUNNER_TEMP/key"
+          printf %s "$SIGNING" | base64 -di | tar xz -C "$RUNNER_TEMP/key"
+          PASS=$(cat "$RUNNER_TEMP/key/pass"); echo "::add-mask::$PASS"
+          printf 'file=%s\npass=%s\nalias=disparue\n' "$RUNNER_TEMP/key/disparue.jks" "$PASS" > keystore.properties
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.14.3'
+
+      - name: Build
+        env:
+          BUILD: ${{ github.run_number }}
+        run: gradle assembleRelease --no-daemon
+
+      - name: Check the signature
+        # Android only installs an update signed with the key of the app already on the phone.
+        run: |
+          APK=app/build/outputs/apk/release/app-release.apk
+          "$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)apksigner" verify --print-certs "$APK" | tee certs.txt
+          grep -q 6912fb9052b4b60759e466c5b44653f2bbc86bcb104c2a0c8cc7b215494dd2f5 certs.txt
+          cp "$APK" Disparue.apk
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: v1.${{ github.run_number }}
+        run: |
+          gh release create "$TAG" Disparue.apk --target "$GITHUB_SHA" --latest --title "Disparue ${TAG#v}" \
+            --notes "Open **Disparue.apk** on your phone. It updates the app and keeps your progress."
+
+      - name: Remove the key
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/key" keystore.properties
